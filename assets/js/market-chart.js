@@ -143,7 +143,8 @@ function drawMarketChart(fig) {
       pen = true;
       marks += markerSVG(s.shape, x(i), y(p.value), s.color);
     });
-    return `<path d="${path}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"${s.dashed ? ' stroke-dasharray="5 4"' : ""}/>${marks}`;
+    // H：線は左から描く（点線の「全体」は描かずに、点と一緒に出す）。2026-12-08 オーナー指示
+    return `<path class="${s.dashed ? "mc-dash" : "mc-line"}"${s.dashed ? "" : ' pathLength="1"'} d="${path}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"${s.dashed ? ' stroke-dasharray="5 4"' : ""}/><g class="mc-marks">${marks}</g>`;
   }).join("");
 
   plot.innerHTML = `
@@ -157,6 +158,11 @@ function drawMarketChart(fig) {
 
   // 指やマウスを当てた日の値を出す
   const svg = plot.querySelector("svg");
+  // H：最初に画面に入ったときだけ線を描く（幅が変わって描き直したときは動かさない）
+  if (!plot.dataset.drawn) {
+    plot.dataset.drawn = "1";
+    revealOnView([svg], "mc-draw");
+  }
   const cross = svg.querySelector(".mc-cross");
   const tip = plot.querySelector(".mc-tip");
   const show = (ev) => {

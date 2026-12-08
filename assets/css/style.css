@@ -798,7 +798,7 @@ html.lightbox-open { overflow: hidden; }
   filter: drop-shadow(3px 3px 0 var(--shadow-color));
   transition: transform 0.15s ease;
 }
-.pager-link:hover .db-ball, .pager-link:focus-visible .db-ball { transform: scale(1.08) rotate(-10deg); }
+
 .pager-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .pager-text { display: flex; flex-direction: column; min-width: 0; }
 .pager-dir { font-size: 0.72rem; font-weight: 900; color: var(--accent); }
@@ -1166,7 +1166,7 @@ button.rate-circle:focus-visible { outline: 3px solid var(--accent); outline-off
 .series-bonus-total { margin: 6px 0 0; font-size: 0.74rem; font-weight: 700; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px 16px; }
 .series-bonus-total strong { font-family: var(--font-display); font-size: 0.95rem; font-variant-numeric: tabular-nums; }
 .series-bonus-total small { font-size: 0.7rem; }
-.sm-done .sm-count::before { content: "★コンプ "; font-family: var(--font); font-size: 0.66rem; font-weight: 900; color: var(--owned); }
+.sm-comp { font-family: var(--font); font-size: 0.66rem; font-weight: 900; color: var(--owned); margin-right: 0.35em; }
 @media (min-width: 720px) { .series-meters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* ---------- アクセス解析のダッシュボード（dashboard.html） ---------- */
@@ -1493,3 +1493,83 @@ button.rate-circle:focus-visible { outline: 3px solid var(--accent); outline-off
 /* ---------- シリーズのページ：フィギュアごとの状態の一覧（2026-11-17 オーナー指示） ---------- */
 .figure-cond-table .muted { color: var(--text-muted); }
 .figure-cond-table td:first-child { min-width: 9em; }
+
+/* ---------- 動き（2026-12-08 オーナー指示で A・B・C2・H・I・K を採用。見本 https://claude.ai/artifact/D6nP3yiQi4PkmE2wYYwGZG ） ----------
+   「視差効果を減らす」（動きを減らす）設定の人には、どれも動かさない */
+
+/* K：上へ戻るの四星球（右下） */
+.to-top {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 30;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.to-top .db-icon { width: 100%; height: 100%; filter: drop-shadow(3px 3px 0 var(--shadow-color)); }
+.to-top:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 50%; }
+
+/* C2：ボールに触れる・押すとふわっと光る */
+.db-icon, .db-ball { transition: filter 0.25s ease, transform 0.25s ease; }
+@media (hover: hover) {
+  a:hover .db-icon, button:hover .db-icon, a:hover .db-ball, a:focus-visible .db-ball, button:focus-visible .db-icon {
+    filter: brightness(1.15) drop-shadow(0 0 6px #ffd23f);
+    transform: scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .db-glow { animation: db-glow 0.7s ease-out; }
+  @keyframes db-glow {
+    40% { filter: brightness(1.25) drop-shadow(0 0 10px #ffd23f); transform: scale(1.1); }
+  }
+
+  /* A：ドラゴンレーダーのスキャン線が回り、光点が点滅する */
+  .rate-circle.radar::before { animation: radar-sweep 3s linear infinite; }
+  .rate-circle.radar::after { animation: radar-blip 1.4s ease-in-out infinite; }
+  @keyframes radar-sweep { to { transform: rotate(360deg); } }
+  @keyframes radar-blip {
+    0%, 100% { opacity: 0.35; transform: scale(0.7); }
+    50% { opacity: 1; transform: scale(1.15); }
+  }
+
+  /* B：所持のバーが左から伸びる。全部そろったバーだけ最後に光が走る */
+  .progress { position: relative; }
+  .progress.anim-wait .p-owned { transform: scaleX(0); transform-origin: left; }
+  .progress.anim-wait.anim-in .p-owned { transform: none; transition: transform 1s cubic-bezier(0.2, 0.9, 0.2, 1.05); }
+  .progress.full.anim-in::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+    transform: translateX(-100%);
+    animation: bar-shine 0.7s 1s ease-out forwards;
+    pointer-events: none;
+  }
+  @keyframes bar-shine { to { transform: translateX(100%); } }
+
+  /* I：「★コンプ」が1回だけ金色にキラッ */
+  .sm-comp {
+    background: linear-gradient(110deg, var(--owned) 40%, #ffd23f 50%, var(--owned) 60%) 100% 0 / 260% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: comp-shine 1.1s 0.4s ease-out forwards;
+  }
+  @keyframes comp-shine { to { background-position: 0 0; } }
+
+  /* H：相場のグラフの線が左から描かれ、点が後から出る */
+  .anim-wait .mc-line { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .anim-wait.mc-draw .mc-line { stroke-dashoffset: 0; transition: stroke-dashoffset 1.2s ease-out; }
+  .anim-wait .mc-marks, .anim-wait .mc-dash { opacity: 0; }
+  .anim-wait.mc-draw .mc-marks, .anim-wait.mc-draw .mc-dash { opacity: 1; transition: opacity 0.4s ease 1s; }
+
+  /* K：上へ戻るの四星球が転がって出てくる */
+  .to-top:not([hidden]) { animation: to-top-in 0.6s cubic-bezier(0.3, 1.4, 0.5, 1); }
+  @keyframes to-top-in { from { opacity: 0; transform: translateX(48px) rotate(200deg); } }
+}

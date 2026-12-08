@@ -175,3 +175,74 @@ function dragonBallIcon(stars, size = 22, className = "db-icon") {
     <g fill="#d92d20">${starShapes}</g>
   </svg>`;
 }
+
+// ---------- 動き（アニメーション。2026-12-08 オーナー指示で A・B・C2・H・I・K を採用） ----------
+// 「視差効果を減らす」（動きを減らす）設定の人には動かさない
+const MOTION_OK = !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+// 画面に入ったときに一度だけ class を付ける（B のバー、H のグラフなど）。入るまでは anim-wait の見た目で待つ
+function revealOnView(els, cls = "anim-in") {
+  const list = [...els];
+  if (!MOTION_OK || !("IntersectionObserver" in window) || list.length === 0) return;
+  list.forEach((el) => el.classList.add("anim-wait"));
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => {
+      if (!en.isIntersecting) return;
+      en.target.classList.add(cls);
+      io.unobserve(en.target);
+    });
+  }, { threshold: 0.2 });
+  list.forEach((el) => io.observe(el));
+}
+
+// 数字を 0 から数え上げる（A の所持率）
+function countUp(el, to, ms = 1200) {
+  if (!el) return;
+  if (!MOTION_OK) { el.textContent = to; return; }
+  const t0 = performance.now();
+  const step = (now) => {
+    const p = Math.min(1, Math.max(0, (now - t0) / ms));
+    el.textContent = Math.round(to * (1 - (1 - p) ** 3));
+    if (p < 1) requestAnimationFrame(step);
+  };
+  el.textContent = 0;
+  requestAnimationFrame(step);
+}
+
+// C2：ボールに触れた・押したときにふわっと光らせる（マウスの「乗せる」は CSS で）
+document.addEventListener("pointerdown", (ev) => {
+  if (!MOTION_OK) return;
+  const host = ev.target.closest?.("a, button");
+  const ball = host?.querySelector(".db-icon, .db-ball");
+  if (!ball) return;
+  ball.classList.remove("db-glow");
+  void ball.getBoundingClientRect();
+  ball.classList.add("db-glow");
+  setTimeout(() => ball.classList.remove("db-glow"), 750);
+});
+
+// K：下に読み進めると右下に出る「上へ戻る」の四星球
+function setupToTop() {
+  if (document.querySelector(".to-top")) return;
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "to-top";
+  btn.setAttribute("aria-label", t("ページの上へ戻る", "Back to top"));
+  btn.innerHTML = dragonBallIcon(4, 52, "db-icon");
+  btn.hidden = true;
+  document.body.appendChild(btn);
+  btn.addEventListener("click", () => {
+    try { window.scrollTo({ top: 0, behavior: MOTION_OK ? "smooth" : "auto" }); } catch { window.scrollTo(0, 0); }
+  });
+  let shown = false;
+  const check = () => {
+    const show = window.scrollY > Math.max(600, window.innerHeight);
+    if (show === shown) return;
+    shown = show;
+    btn.hidden = !show;
+  };
+  window.addEventListener("scroll", check, { passive: true });
+  check();
+}
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setupToTop);
+else setupToTop();

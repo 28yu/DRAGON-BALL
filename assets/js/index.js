@@ -15,7 +15,7 @@ function progressHTML(items, withBreakdown = true, unit = "点") {
   const notOwned = c.not_owned + c.ordered;
   const pct = (n) => (total ? (n / total) * 100 : 0);
   return `
-    <div class="progress" role="img" aria-label="${t(`所持 ${c.owned}点、未所持 ${notOwned}点、未確認 ${c.unconfirmed}点`, `Owned ${c.owned}, not owned ${notOwned}, unconfirmed ${c.unconfirmed}`)}">
+    <div class="progress${total && c.owned === total ? " full" : ""}" role="img" aria-label="${t(`所持 ${c.owned}点、未所持 ${notOwned}点、未確認 ${c.unconfirmed}点`, `Owned ${c.owned}, not owned ${notOwned}, unconfirmed ${c.unconfirmed}`)}">
       ${c.owned ? `<span class="p-owned" style="width:${pct(c.owned)}%"></span>` : ""}
       ${notOwned ? `<span class="p-notowned" style="width:${pct(notOwned)}%"></span>` : ""}
       ${c.unconfirmed ? `<span class="p-unconfirmed" style="width:${pct(c.unconfirmed)}%"></span>` : ""}
@@ -47,7 +47,7 @@ function categoryCardHTML(cat, items) {
 // 別に集計するカテゴリー（ドラゴンボールカプセル）のシリーズのカード（2026-10-06 オーナー指示。2026-11-15 から別集計）
 // 上の数字は「全種そろったシリーズの数」。その下にシリーズごとのフィギュアの所持数のメーターを並べる
 function meterHTML(owned, total) {
-  return `<div class="progress" role="img" aria-label="${owned} / ${total}">${owned && total ? `<span class="p-owned" style="width:${(owned / total) * 100}%"></span>` : ""}</div>`;
+  return `<div class="progress${total && owned === total ? " full" : ""}" role="img" aria-label="${owned} / ${total}">${owned && total ? `<span class="p-owned" style="width:${(owned / total) * 100}%"></span>` : ""}</div>`;
 }
 function seriesCardHTML(cat, seriesList) {
   let complete = 0;
@@ -67,7 +67,7 @@ function seriesCardHTML(cat, seriesList) {
     return `
       <li${done ? ' class="sm-done"' : ""}><a href="${itemURL(s.id)}">
         <span class="sm-name">${escapeHTML(cardTitle(s))}</span>
-        <span class="sm-count">${owned}<small> / ${figs.length}${t("体", "")}</small>${bonus.length ? `<small class="sm-bonus">${t("＋ボーナス", "+ Bonus")} ${bOwned} / ${bonus.length}</small>` : ""}</span>
+        <span class="sm-count">${done ? `<span class="sm-comp">${t("★コンプ", "★Complete")}</span>` : ""}${owned}<small> / ${figs.length}${t("体", "")}</small>${bonus.length ? `<small class="sm-bonus">${t("＋ボーナス", "+ Bonus")} ${bOwned} / ${bonus.length}</small>` : ""}</span>
         ${meterHTML(owned, figs.length)}
       </a></li>`;
   }).join("");
@@ -112,7 +112,7 @@ function heroHTML(items, label, unit) {
   return `
     <div class="hero-card">
       <button type="button" class="rate-circle${rateStyle() === "plain" ? "" : " radar"}" aria-label="${t("所持率の表示を切り替える", "Switch the ownership rate display")}">
-        <span class="rate-num">${rate}<small>%</small></span>
+        <span class="rate-num"><span class="rate-val" data-to="${rate}">${rate}</span><small>%</small></span>
         <span class="rate-label">${c.unconfirmed > 0 ? t("所持率（暫定）", "Owned (provisional)") : t("所持率", "Owned")}</span>
       </button>
       <div class="hero-body">
@@ -168,6 +168,9 @@ function renderSummary(data) {
   el.innerHTML = `${mainGroup}${notice}${capsuleGroups}${alertNotice}`;
   setupRateToggle();
   setupSeriesToggle();
+  // A：所持率を 0 から数え上げる。B：バーを画面に入ったときに伸ばす（2026-12-08 オーナー指示）
+  el.querySelectorAll(".rate-val").forEach((v) => countUp(v, Number(v.dataset.to) || 0));
+  revealOnView(el.querySelectorAll(".progress"));
 }
 
 // 所持率の丸：初期表示はドラゴンレーダー風。タップで今までの黄色い丸と切り替え、選んだ方を覚える（2026-10-05 オーナー指示）
