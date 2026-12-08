@@ -2,7 +2,7 @@
   "meta": {
     "title": "DRAGON BALL COLLECTION",
     "schemaVersion": 1,
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-08",
     "description": "収集対象の商品データの原本。サイトはこのファイルだけを読み込んで表示する。項目の意味は docs/data-spec.md を参照。"
   },
   "categories": [
@@ -4344,8 +4344,12 @@
       "title": "ファミコン神拳奥義大全書 巻の三 ドラゴンボールのすべて",
       "release": {
         "value": "1986-12-15",
-        "status": "reference",
+        "status": "confirmed",
         "sources": [
+          {
+            "title": "購入した現物の奥付（メルカリの出品写真）",
+            "url": "https://28yu.github.io/DRAGON-BALL/assets/images/items/GUIDE-001/colophon.jpg"
+          },
           {
             "title": "Wikipedia「ドラゴンボール 神龍の謎」関連書籍",
             "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB_%E7%A5%9E%E9%BE%8D%E3%81%AE%E8%AC%8E"
@@ -4363,12 +4367,16 @@
             "url": "https://auctions.yahoo.co.jp/jp/auction/s1241229258"
           }
         ],
-        "note": ""
+        "note": "奥付「1986年12月15日 第1刷発行」。所持している本は「1988年5月30日 第3刷発行」。"
       },
       "publisher": {
         "value": "ホーム社（発行）・集英社（発売）",
-        "status": "reference",
+        "status": "confirmed",
         "sources": [
+          {
+            "title": "購入した現物の奥付（メルカリの出品写真）",
+            "url": "https://28yu.github.io/DRAGON-BALL/assets/images/items/GUIDE-001/colophon.jpg"
+          },
           {
             "title": "Wikipedia「ドラゴンボール 神龍の謎」関連書籍",
             "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB_%E7%A5%9E%E9%BE%8D%E3%81%AE%E8%AC%8E"
@@ -4386,12 +4394,16 @@
             "url": "https://auctions.yahoo.co.jp/jp/auction/s1241229258"
           }
         ],
-        "note": ""
+        "note": "奥付の発行所「株式会社 ホーム社」、発売元「株式会社 集英社」。"
       },
       "isbn": {
         "value": "4-8342-1053-7",
-        "status": "reference",
+        "status": "confirmed",
         "sources": [
+          {
+            "title": "購入した現物の奥付（メルカリの出品写真）",
+            "url": "https://28yu.github.io/DRAGON-BALL/assets/images/items/GUIDE-001/colophon.jpg"
+          },
           {
             "title": "Wikipedia「ドラゴンボール 神龍の謎」関連書籍",
             "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB_%E7%A5%9E%E9%BE%8D%E3%81%AE%E8%AC%8E"
@@ -4409,7 +4421,7 @@
             "url": "https://auctions.yahoo.co.jp/jp/auction/s1241229258"
           }
         ],
-        "note": ""
+        "note": "奥付・裏表紙の表記。"
       },
       "modelNumber": {
         "value": null,
@@ -4430,37 +4442,68 @@
         "note": ""
       },
       "listPrice": {
-        "value": null,
-        "status": "unconfirmed",
-        "sources": [],
-        "note": ""
+        "value": 360,
+        "status": "confirmed",
+        "sources": [
+          {
+            "title": "購入した現物の裏表紙「定価360円」（メルカリの出品写真）",
+            "url": "https://28yu.github.io/DRAGON-BALL/assets/images/items/GUIDE-001/back.jpg"
+          }
+        ],
+        "note": "消費税の導入（1989年）より前の定価。"
       },
       "ownership": {
-        "status": "not_owned",
-        "checkedAt": "2026-11-07",
-        "note": ""
+        "status": "owned",
+        "checkedAt": "2026-12-08",
+        "note": "入手先：メルカリ"
       },
       "condition": {
         "box": null,
         "manual": null,
         "obi": null,
-        "extras": null,
-        "overall": null,
-        "note": ""
+        "extras": "袋とじの秘マップ（開封済み）",
+        "overall": "やや傷や汚れあり（出品時の状態）",
+        "note": "出品の説明文と写真による。1988年5月30日の第3刷。中古本のため相応の汚れ・劣化あり。書き込みのあるページがある（通読には問題なし）。袋とじは開封済み。帯の有無は説明文に記載なし（写真にも写っていない）。"
       },
-      "purchases": [],
+      "purchases": [
+        {
+          "date": "2026-12-05",
+          "price": 2100,
+          "shipping": 0,
+          "shop": "メルカリ",
+          "note": "送料込み2,100円。出品タイトル「ファミコン神拳奥義大全書 巻の三」。"
+        }
+      ],
       "marketPrices": [],
       "references": [],
       "images": [
         {
           "path": "assets/images/items/GUIDE-001/front.jpg",
-          "caption": "表紙（参考画像）",
-          "kind": "reference"
+          "caption": "表紙"
         },
         {
           "path": "assets/images/items/GUIDE-001/back.jpg",
-          "caption": "裏表紙（参考画像）",
-          "kind": "reference"
+          "caption": "裏表紙"
+        },
+        {
+          "path": "assets/images/items/GUIDE-001/spine.jpg",
+          "caption": "背表紙"
+        },
+        {
+          "path": "assets/images/items/GUIDE-001/page-intro.jpg",
+          "caption": "中のページ（はじめのページ）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-001/colophon.jpg",
+          "caption": "奥付（1988年5月30日 第3刷）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-001/secret-map.jpg",
+          "caption": "袋とじの秘マップ（開封済み）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-001/contents.jpg",
+          "caption": "目次"
         }
       ],
       "alerts": [],
@@ -4477,6 +4520,10 @@
         {
           "date": "2026-11-07",
           "change": "参考画像（裏表紙）を登録（2026-11-07 オーナー指示でネットから取得）。出典 https://auctions.yahoo.co.jp/jp/auction/s1241229258"
+        },
+        {
+          "date": "2026-12-08",
+          "change": "購入を記録（メルカリ、2026-12-05、送料込み2,100円）。所持状況を「所持」に変更（オーナー指示）。参考画像を、購入した現物のメルカリの出品写真7枚に差し替え。商品の状態を出品の説明文と写真にもとづいて登録。奥付と裏表紙で発売日（初版 1986-12-15）・発行所・ISBN・定価（360円）を確認。出品ページ https://jp.mercari.com/item/m93543935018"
         }
       ]
     },
