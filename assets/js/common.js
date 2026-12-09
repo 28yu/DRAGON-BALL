@@ -246,3 +246,48 @@ function setupToTop() {
 }
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setupToTop);
 else setupToTop();
+
+// ---------- ヘッダーの動き（2026-12-09 オーナー指示で H1・H5 を採用。見本 https://claude.ai/artifact/3DLzpaizQJ9V2H5i7KeobM ） ----------
+function setupHeaderMotion() {
+  const header = document.querySelector(".site-header");
+  const title = header?.querySelector(".site-title");
+  if (!header || !title) return;
+
+  // H1：ロゴがドンッと登場。毎回だとうるさいので、ブラウザを開いて最初に見たページだけ
+  let seen = false;
+  try { seen = sessionStorage.getItem("db-intro") === "1"; sessionStorage.setItem("db-intro", "1"); } catch (e) { seen = true; }
+  if (MOTION_OK && !seen) {
+    // ロゴの字（Webフォント）の読み込みを待ってから動かす。0.8秒で読み込めなければ動かさない（字の形が途中で変わるため）
+    const start = () => {
+      const burst = document.createElement("span");
+      burst.className = "logo-burst";
+      burst.setAttribute("aria-hidden", "true");
+      title.prepend(burst);
+      header.classList.add("intro");
+      setTimeout(() => { header.classList.remove("intro"); burst.remove(); }, 1600);
+    };
+    const ready = document.fonts?.load ? document.fonts.load('400 1em "Dela Gothic One"') : Promise.resolve();
+    Promise.race([ready.then(() => "ok", () => "ng"), new Promise((r) => setTimeout(() => r("late"), 800))]).then((v) => { if (v === "ok") start(); });
+  }
+
+  // H5：元のヘッダーが画面から消えたら、細い帯のヘッダーを上に出す（右の四星球でページの上へ戻る）
+  if (document.querySelector(".mini-header")) return;
+  const link = title.querySelector("a");
+  const bar = document.createElement("div");
+  bar.className = "mini-header";
+  bar.innerHTML = `<div class="container"><a class="mini-logo" href="${escapeHTML(link?.getAttribute("href") || "index.html")}">DRAGON BALL <span>COLLECTION</span></a><button type="button" class="mini-ball" aria-label="${escapeHTML(t("ページの上へ戻る", "Back to top"))}">${dragonBallIcon(4, 38, "db-icon")}</button></div>`;
+  document.body.appendChild(bar);
+  bar.querySelector(".mini-ball").addEventListener("click", () => {
+    try { window.scrollTo({ top: 0, behavior: MOTION_OK ? "smooth" : "auto" }); } catch { window.scrollTo(0, 0); }
+  });
+  const setOn = (on) => {
+    document.documentElement.classList.toggle("mini-on", on);
+    bar.inert = !on;
+  };
+  setOn(false);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([en]) => setOn(!en.isIntersecting)).observe(header);
+  }
+}
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setupHeaderMotion);
+else setupHeaderMotion();

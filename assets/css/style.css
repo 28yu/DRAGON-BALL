@@ -187,7 +187,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 main.container { padding-top: 28px; padding-bottom: 48px; }
 
 section { margin-bottom: 44px; }
-section[id], h2[id] { scroll-margin-top: 12px; }
+section[id], h2[id] { scroll-margin-top: 64px; } /* 細い帯のヘッダー（52px）の下に来るように */
 
 /* 見出し：黒い帯を少し斜めにしたマンガ風 */
 .section-title {
@@ -883,7 +883,7 @@ html.lightbox-open { overflow: hidden; }
 }
 .page-toc a:hover, .page-toc a:focus-visible { background: var(--brand-yellow); color: #161616; }
 /* 目次で移動したとき、見出しが固定の目次に隠れないようにする */
-#detail section[id] { scroll-margin-top: 64px; }
+#detail section[id] { scroll-margin-top: 116px; }
 
 /* ---------- 詳細ページ：相場の最新一覧（D） ---------- */
 .market-latest { width: 100%; }
@@ -1573,4 +1573,81 @@ button.rate-circle:focus-visible { outline: 3px solid var(--accent); outline-off
   /* K：上へ戻るの四星球が転がって出てくる */
   .to-top:not([hidden]) { animation: to-top-in 0.6s cubic-bezier(0.3, 1.4, 0.5, 1); }
   @keyframes to-top-in { from { opacity: 0; transform: translateX(48px) rotate(200deg); } }
+}
+
+/* ---------- ヘッダーの動き（2026-12-09 オーナー指示で H1・H5 を採用） ---------- */
+/* H5：元のヘッダーが画面から消えたら出る、細い帯のヘッダー */
+.mini-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  height: calc(52px + env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+  background-color: var(--brand);
+  background-image: radial-gradient(var(--dot) 1.4px, transparent 1.6px);
+  background-size: 9px 9px;
+  border-bottom: 3px solid var(--ink);
+  transform: translateY(-110%);
+  visibility: hidden;
+}
+.mini-on .mini-header { transform: none; visibility: visible; }
+.mini-header .container { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.mini-logo {
+  display: inline-block;
+  padding: 4px 10px 5px;
+  background: var(--surface);
+  color: var(--text);
+  border: 3px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--shadow-color);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.mini-logo span { font-size: 0.6em; letter-spacing: 0.2em; color: var(--accent); }
+.mini-ball { width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; -webkit-tap-highlight-color: transparent; }
+.mini-ball .db-icon { width: 38px; height: 38px; filter: drop-shadow(2px 2px 0 var(--shadow-color)); }
+.mini-ball:focus-visible, .mini-logo:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+/* 細い帯の四星球も「上へ戻る」なので、帯が出ている間は右下の四星球（案K）を出さない（同じボタンが2つ並ぶため） */
+.mini-on .to-top { display: none; }
+/* 詳細ページの目次は、細い帯の下で止まる */
+.mini-on .page-toc { top: calc(52px + env(safe-area-inset-top, 0px)); }
+
+/* H1：ロゴの後ろの効果線（最初に見たページだけ） */
+.site-header { position: relative; overflow: hidden; isolation: isolate; }
+.site-title { position: relative; }
+.site-title a { position: relative; z-index: 1; }
+.logo-burst {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 300px;
+  height: 300px;
+  margin: -150px 0 0 -150px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(rgba(255, 255, 255, 0.75) 0 4deg, transparent 4deg 14deg);
+  -webkit-mask: radial-gradient(circle, transparent 28%, #000 30%, transparent 70%);
+  mask: radial-gradient(circle, transparent 28%, #000 30%, transparent 70%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mini-header { transition: transform 0.25s ease, visibility 0.25s; }
+  .site-header.intro .site-title a { animation: logo-don 0.55s cubic-bezier(0.2, 1.6, 0.4, 1) 0.1s backwards; }
+  .site-header.intro .logo-burst { animation: logo-burst 0.7s 0.42s ease-out; }
+  .site-header.intro { animation: header-shake 0.25s 0.6s; }
+  @keyframes logo-don { from { opacity: 0; transform: rotate(-2deg) scale(2.4); } }
+  @keyframes logo-burst {
+    0% { opacity: 0; transform: scale(0.5); }
+    30% { opacity: 1; }
+    100% { opacity: 0; transform: scale(1.4); }
+  }
+  @keyframes header-shake {
+    30% { transform: translate(-4px, 3px); }
+    60% { transform: translate(4px, -2px); }
+  }
 }
