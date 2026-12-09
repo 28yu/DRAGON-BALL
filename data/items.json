@@ -31515,6 +31515,56 @@
       ],
       "images": [
         {
+          "path": "assets/images/items/FIG-001/ref-01.jpg",
+          "caption": "全身（台座・支柱付き）（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/FIG-001/ref-02.jpg",
+          "caption": "上半身のアップ（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/FIG-001/ref-03.jpg",
+          "caption": "後ろから（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/FIG-001/ref-04.jpg",
+          "caption": "足元と支柱（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/FIG-001/ref-05.jpg",
+          "caption": "上から（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/FIG-001/ref-06.jpg",
+          "caption": "箱と並べて（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/FIG-001/ref-07.jpg",
+          "caption": "台座と支柱（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/FIG-001/ref-08.jpg",
+          "caption": "箱の上面（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/FIG-001/ref-09.jpg",
+          "caption": "箱の側面（注意書き）（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/FIG-001/ref-10.jpg",
+          "caption": "箱の側面（参考画像・未所持）",
+          "kind": "reference"
+        },
+        {
           "path": "assets/images/items/FIG-001/front.jpg",
           "caption": "お店の陳列（箱とフィギュア、2026年12月 秋葉原）"
         },
@@ -31533,6 +31583,10 @@
         {
           "date": "2026-12-09",
           "change": "収集対象（フィギュア）として登録（オーナー指示。秋葉原の店頭で見つけた物。オーナー撮影の写真3枚）。公式サイトのお知らせとバンプレストの商品ページで内容を確認し、ヤフオクの落札1件とお店の値段を相場の記録に追加"
+        },
+        {
+          "date": "2026-12-09",
+          "change": "参考画像10枚を追加し、オーナーの写真3枚の前に置いた（オーナー指示。ネットで調べた本物の当選品の写真）。出典：ヤフオクの落札 https://auctions.yahoo.co.jp/jp/auction/c1229420640 。1枚目は出品者の札が写らないように切り抜き"
         }
       ],
       "market": {
