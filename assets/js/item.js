@@ -100,6 +100,10 @@ function basicInfoHTML(item, category, data) {
     rows.push(row(t("JANコード・型番", "JAN code / model no."), factHTML(item.modelNumber)));
     rows.push(row(t("メーカー希望小売価格", "Suggested retail price"), factHTML(item.listPrice, formatYen)));
     return `<table class="info-table">${rows.join("")}</table>`;
+  } else if (item.category === "figure") {
+    // フィギュア（景品・限定品など。2026-12-09 追加）：商品内容と型番を出す
+    rows.push(row(t("商品内容", "Contents"), factHTML(item.contents)));
+    rows.push(row(t("JANコード・型番", "JAN code / model no."), factHTML(item.modelNumber)));
   } else {
     rows.push(row(t("対応機種", "Platform"), factHTML(item.platform)));
     rows.push(row(t("ジャンル", "Genre"), factHTML(item.genre)));

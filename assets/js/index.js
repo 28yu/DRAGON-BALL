@@ -104,6 +104,10 @@ function setupSeriesToggle() {
 function inSummary(cat) {
   return cat?.inSummary !== false;
 }
+// "listOnly": true のカテゴリー（フィギュア。2026-12-09 追加）は、どちらの集計にも入れず一覧に載せるだけ
+function listOnly(cat) {
+  return cat?.listOnly === true;
+}
 
 // 所持率の丸（ドラゴンレーダー）と「所持 / 収集対象」の大きなカード
 function heroHTML(items, label, unit) {
@@ -125,7 +129,7 @@ function heroHTML(items, label, unit) {
 
 function renderSummary(data) {
   const el = document.getElementById("summary");
-  const summaryCats = data.categories.filter(inSummary);
+  const summaryCats = data.categories.filter((cat) => inSummary(cat) && !listOnly(cat));
   const all = data.items.filter((i) => summaryCats.some((cat) => cat.id === i.category));
   const c = countByOwnership(all);
 
@@ -139,7 +143,7 @@ function renderSummary(data) {
 
   // 2. ドラゴンボールカプセル：フィギュア（ボーナスパーツを除く）の所持率で別に集計する（2026-11-15 オーナー指示）
   const capsuleGroups = data.categories
-    .filter((cat) => !inSummary(cat))
+    .filter((cat) => !inSummary(cat) && !listOnly(cat))
     .map((cat) => {
       const series = data.items.filter((i) => i.category === cat.id);
       const figs = series.flatMap((s) => regularFigures(s));

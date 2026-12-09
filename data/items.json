@@ -2,7 +2,7 @@
   "meta": {
     "title": "DRAGON BALL COLLECTION",
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-09",
     "description": "収集対象の商品データの原本。サイトはこのファイルだけを読み込んで表示する。項目の意味は docs/data-spec.md を参照。"
   },
   "categories": [
@@ -72,6 +72,13 @@
       "label": "ドラゴンボールカプセル",
       "description": "メガハウスのコレクションフィギュア（ドラゴンボール形のカプセルに名シーンのジオラマ入り）。コレクション概要では、ゲーム・攻略本・カードダス関連とは別に、フィギュアの所持率で集計する",
       "inSummary": false
+    },
+    {
+      "id": "figure",
+      "idPrefix": "FIG",
+      "label": "フィギュア",
+      "description": "ドラゴンボールのフィギュア（ゲームセンターの景品・限定品など）。コレクション概要の集計には含めない",
+      "listOnly": true
     }
   ],
   "items": [
@@ -31374,6 +31381,179 @@
           "MASTERLISE"
         ],
         "mercariQuery": "ドラカプメモリアル 親子かめはめ波"
+      }
+    },
+    {
+      "id": "FIG-001",
+      "category": "figure",
+      "title": "ドラゴンボールZ 地球育ちのサイヤ人 -孫悟空-（界王拳）二次元彩色ver.",
+      "release": {
+        "value": "2022-02",
+        "status": "reference",
+        "sources": [
+          {
+            "title": "ドラゴンボールオフィシャルサイト「放て、最強のかめはめ波!! ナムコ限定フィギュアが登場！」（2022-02-17）",
+            "url": "https://dragon-ball-official.com/news/01_863.html"
+          },
+          {
+            "title": "バンプレストナビサイト「ドラゴンボールZ 地球育ちのサイヤ人-孫悟空(界王拳)-」",
+            "url": "https://bsp-prize.jp/item/2553342/"
+          }
+        ],
+        "note": "抽選キャンペーンの当選品。キャンペーンは、元の景品（ふつうの色）がナムコの店舗に登場した2022年2月18日に合わせて開催。当選品が届いた日は未確認。"
+      },
+      "publisher": {
+        "value": "バンダイナムコアミューズメント（発売元）・バンプレスト",
+        "status": "reference",
+        "sources": [
+          {
+            "title": "ドラゴンボールオフィシャルサイト「放て、最強のかめはめ波!! ナムコ限定フィギュアが登場！」（2022-02-17）",
+            "url": "https://dragon-ball-official.com/news/01_863.html"
+          },
+          {
+            "title": "バンプレストナビサイト「ドラゴンボールZ 地球育ちのサイヤ人-孫悟空(界王拳)-」",
+            "url": "https://bsp-prize.jp/item/2553342/"
+          }
+        ],
+        "note": "公式サイトの発売元の表記と、箱のBANPRESTOのロゴ。"
+      },
+      "isbn": {
+        "value": null,
+        "status": "unconfirmed",
+        "sources": [],
+        "note": ""
+      },
+      "modelNumber": {
+        "value": null,
+        "status": "unconfirmed",
+        "sources": [],
+        "note": "未確認。"
+      },
+      "platform": {
+        "value": null,
+        "status": "unconfirmed",
+        "sources": [],
+        "note": ""
+      },
+      "genre": {
+        "value": null,
+        "status": "unconfirmed",
+        "sources": [],
+        "note": ""
+      },
+      "listPrice": {
+        "value": null,
+        "status": "unconfirmed",
+        "sources": [
+          {
+            "title": "ドラゴンボールオフィシャルサイト「放て、最強のかめはめ波!! ナムコ限定フィギュアが登場！」（2022-02-17）",
+            "url": "https://dragon-ball-official.com/news/01_863.html"
+          }
+        ],
+        "note": "非売品（ナムコ限定景品のプレゼントキャンペーンの抽選の当選品）。"
+      },
+      "contents": {
+        "value": "孫悟空（界王拳）のフィギュア1体（台座・支柱付き）。アニメの絵のように影を塗り分けた「二次元彩色」の特別な色。抽選で30名だけに当たった限定品。元の景品（ふつうの色）は全1種・約18cm。",
+        "status": "reference",
+        "sources": [
+          {
+            "title": "ドラゴンボールオフィシャルサイト「放て、最強のかめはめ波!! ナムコ限定フィギュアが登場！」（2022-02-17）",
+            "url": "https://dragon-ball-official.com/news/01_863.html"
+          },
+          {
+            "title": "バンプレストナビサイト「ドラゴンボールZ 地球育ちのサイヤ人-孫悟空(界王拳)-」",
+            "url": "https://bsp-prize.jp/item/2553342/"
+          }
+        ],
+        "note": "当選者数（30名）は公式サイトのお知らせ、大きさは元の景品のバンプレストの商品ページによる。"
+      },
+      "ownership": {
+        "status": "not_owned",
+        "checkedAt": "2026-12-09",
+        "note": ""
+      },
+      "condition": {
+        "box": null,
+        "manual": null,
+        "obi": null,
+        "extras": null,
+        "overall": null,
+        "note": ""
+      },
+      "purchases": [],
+      "marketPrices": [
+        {
+          "surveyedAt": "2026-12-09",
+          "priceMin": 158400,
+          "priceMax": 158400,
+          "condition": "中古（箱付き）",
+          "basis": "Yahoo!オークションの落札1件（2026-08-12、税込158,400円・入札1件）。本物の落札はこの1件だけ見つかった",
+          "source": {
+            "title": "ヤフオク 落札「中古品 バンプレスト ドラゴンボールZ 地球育ちのサイヤ人 孫悟空 界王拳 二次元彩色ver.」（2026-08-12）",
+            "url": "https://auctions.yahoo.co.jp/jp/auction/c1229420640"
+          },
+          "note": "二次元彩色風に個人が塗り直したリペイント品（1〜10万円ほど）が多く出ているので、相場の比較に入れていない。"
+        },
+        {
+          "surveyedAt": "2026-12-09",
+          "priceMin": 369900,
+          "priceMax": 369900,
+          "condition": "中古・店頭（箱付き）",
+          "basis": "秋葉原の店頭の値札（税込369,900円）。オーナー撮影の写真",
+          "note": "お店の販売価格。"
+        }
+      ],
+      "references": [
+        {
+          "title": "ドラゴンボールオフィシャルサイト「放て、最強のかめはめ波!! ナムコ限定フィギュアが登場！」（2022-02-17）",
+          "url": "https://dragon-ball-official.com/news/01_863.html"
+        },
+        {
+          "title": "バンプレストナビサイト「ドラゴンボールZ 地球育ちのサイヤ人-孫悟空(界王拳)-」",
+          "url": "https://bsp-prize.jp/item/2553342/"
+        }
+      ],
+      "images": [
+        {
+          "path": "assets/images/items/FIG-001/front.jpg",
+          "caption": "お店の陳列（箱とフィギュア、2026年12月 秋葉原）"
+        },
+        {
+          "path": "assets/images/items/FIG-001/tag.jpg",
+          "caption": "箱の上面と手書きの札（ナムコ限定 抽選 30体限定）"
+        },
+        {
+          "path": "assets/images/items/FIG-001/price-tag.jpg",
+          "caption": "値札（税込369,900円）"
+        }
+      ],
+      "alerts": [],
+      "notes": "2026-12-09 にオーナーが秋葉原の店頭で見つけた物（オーナー撮影の写真）。ゲームセンター「ナムコ」限定の景品「地球育ちのサイヤ人 -孫悟空-（界王拳）」の登場を記念したプレゼントキャンペーンで、対象の景品を取った人から抽選で30名に当たった特別な色の版。お店では売られていない。ヤフオクには、ふつうの景品などを個人が二次元彩色風に塗り直したリペイント品が多く出ているので、買うときは箱の「二次元彩色ver.」の印刷やキャンペーン当選品の表記を確かめる。",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "収集対象（フィギュア）として登録（オーナー指示。秋葉原の店頭で見つけた物。オーナー撮影の写真3枚）。公式サイトのお知らせとバンプレストの商品ページで内容を確認し、ヤフオクの落札1件とお店の値段を相場の記録に追加"
+        }
+      ],
+      "market": {
+        "query": "地球育ちのサイヤ人 界王拳 二次元彩色",
+        "mustInclude": [
+          "二次元彩色",
+          "界王拳",
+          "地球育ち"
+        ],
+        "exclude": [
+          "リペイント",
+          "塗り直",
+          "塗装",
+          "カスタム",
+          "一番くじ",
+          "Grandista",
+          "MATCH MAKERS",
+          "G×materia",
+          "身勝手",
+          "超サイヤ人"
+        ]
       }
     }
   ]
