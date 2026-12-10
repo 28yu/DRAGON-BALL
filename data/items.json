@@ -2,7 +2,7 @@
   "meta": {
     "title": "DRAGON BALL COLLECTION",
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-10",
     "description": "収集対象の商品データの原本。サイトはこのファイルだけを読み込んで表示する。項目の意味は docs/data-spec.md を参照。"
   },
   "categories": [
@@ -5217,9 +5217,9 @@
         "note": ""
       },
       "ownership": {
-        "status": "not_owned",
-        "checkedAt": "2026-11-07",
-        "note": ""
+        "status": "owned",
+        "checkedAt": "2026-12-10",
+        "note": "入手先：駿河屋"
       },
       "condition": {
         "box": null,
@@ -5227,9 +5227,17 @@
         "obi": null,
         "extras": null,
         "overall": null,
-        "note": ""
+        "note": "届いた現物の状態は未確認。中古品（駿河屋の商品名「中古攻略本FC」）。"
       },
-      "purchases": [],
+      "purchases": [
+        {
+          "date": "2026-12-04",
+          "price": 1800,
+          "shipping": 240,
+          "shop": "駿河屋",
+          "note": "商品1,800円＋送料・通信販売手数料240円（総合計2,040円）。2026-12-08 発送、受け取り済み。駿河屋の商品名「中古攻略本FC <<RPG(ロールプレイングゲーム)>> FC ドラゴンボールZ3 烈戦人造人間 ファミコン奥義大全書」。"
+        }
+      ],
       "marketPrices": [],
       "references": [],
       "images": [
@@ -5258,6 +5266,10 @@
         {
           "date": "2026-11-07",
           "change": "参考画像（裏表紙）を登録（2026-11-07 オーナー指示でネットから取得）。出典 https://auctions.yahoo.co.jp/jp/auction/q1235000454"
+        },
+        {
+          "date": "2026-12-10",
+          "change": "駿河屋で購入（2026-12-04 注文、1,800円＋送料240円、2026-12-08 発送、受け取り済み）。所持状況を「所持」に変更し、購入記録を登録（オーナー指示）"
         }
       ]
     },
