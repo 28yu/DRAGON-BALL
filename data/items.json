@@ -4597,13 +4597,83 @@
       "purchases": [],
       "marketPrices": [],
       "references": [],
-      "images": [],
+      "images": [
+        {
+          "path": "assets/images/items/GUIDE-002/front.jpg",
+          "caption": "巻物の外側（題字「神龍の謎」）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/back.jpg",
+          "caption": "巻物の外側（裏側）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-1.jpg",
+          "caption": "中身（第一部 其之一 亀仙人との出会い）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-2.jpg",
+          "caption": "中身（其之二 ウーロンあらわる）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-3.jpg",
+          "caption": "中身（其之三 砂漠の盗賊ヤムチャ・其之四 フライパン山）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-4.jpg",
+          "caption": "中身（其之四 フライパン山）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-5.jpg",
+          "caption": "中身（其之五 ウサギ団・其之六 ピラフ大王）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-6.jpg",
+          "caption": "中身（其之六 ピラフ大王）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-7.jpg",
+          "caption": "中身（第二部）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-8.jpg",
+          "caption": "中身（第三部 其之十一）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-9.jpg",
+          "caption": "中身（其之十二 セブンアイランド）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-10.jpg",
+          "caption": "中身（其之十三 ジャングル王ピンボ）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-002/extra-11.jpg",
+          "caption": "中身（其之十四 コンペイ塔）",
+          "kind": "reference"
+        }
+      ],
       "alerts": [],
-      "notes": "発売当時の「神龍を探せ!!」キャンペーンで抽選2000名に贈られた巻物型の攻略本（Wikipediaの記述による）。市販品ではなく、現物・出品・書誌情報は見つかっていない。出版社も未確認。",
+      "notes": "発売当時の「神龍を探せ!!」キャンペーンで抽選2000名に贈られた巻物型の攻略本（Wikipediaの記述による）。市販品ではない。2026-12-12 にメルカリの過去の出品（売り切れ）で現物の写真を確認：巻物の外側に題字「神龍の謎」、中身は第一部〜第三部・其之一〜其之十四の敵キャラのデータと攻略。出版社は未確認。",
       "history": [
         {
           "date": "2026-11-07",
           "change": "収集対象として登録（ドラゴンボール 神龍の謎の攻略本）"
+        },
+        {
+          "date": "2026-12-12",
+          "change": "参考画像を登録（メルカリの過去の出品写真13枚。巻物の外側2枚と中身11枚。オーナー指示）。出品ページ https://jp.mercari.com/item/m47188779353"
         }
       ]
     },
