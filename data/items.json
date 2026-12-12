@@ -6366,19 +6366,27 @@
         "note": ""
       },
       "ownership": {
-        "status": "not_owned",
-        "checkedAt": "2026-11-07",
-        "note": ""
+        "status": "owned",
+        "checkedAt": "2026-12-12",
+        "note": "入手先：駿河屋 ウイングタウン岡崎店（メルカリShops）"
       },
       "condition": {
         "box": null,
         "manual": null,
         "obi": null,
-        "extras": null,
-        "overall": null,
-        "note": ""
+        "extras": "なし（冊子単品）",
+        "overall": "目立った傷や汚れなし（出品時の状態）",
+        "note": "出品の説明による。届く前のため、現物の状態は未確認。出品の写真はお店のイメージ画像。"
       },
-      "purchases": [],
+      "purchases": [
+        {
+          "date": null,
+          "price": 2087,
+          "shipping": null,
+          "shop": "駿河屋 ウイングタウン岡崎店（メルカリShops）",
+          "note": "商品2,087円。送料は未確認（出品ページの表示は1,070〜2,400円）。購入日は未確認（2026-12-12 に購入の連絡）。未着。出品タイトル「【中古】攻略本 ≪RPG(ロールプレイングゲーム)≫ クロノ・トリガー THE BATTLE/DRAGON BALL Z 超悟空伝 突撃編」。"
+        }
+      ],
       "marketPrices": [],
       "references": [],
       "images": [
@@ -6390,6 +6398,11 @@
         {
           "path": "assets/images/items/GUIDE-015/back.jpg",
           "caption": "裏表紙（参考画像）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-015/listing.jpg",
+          "caption": "両面の表紙（参考画像）",
           "kind": "reference"
         }
       ],
@@ -6407,6 +6420,10 @@
         {
           "date": "2026-11-07",
           "change": "参考画像（裏表紙）を登録（2026-11-07 オーナー指示でネットから取得）。出典 https://page.auctions.yahoo.co.jp/jp/auction/v1239260500"
+        },
+        {
+          "date": "2026-12-12",
+          "change": "駿河屋 ウイングタウン岡崎店（メルカリShops）で購入（2,087円、送料・購入日は未確認、未着）。所持状況を「所持」に変更し、購入記録と商品の状態（出品の説明）を登録（オーナー指示）。出品の写真1枚（両面の表紙、お店のイメージ画像）を参考画像に追加。出品ページ https://jp.mercari.com/shops/product/2JYUym8tkxNNqezmz7Zzt7"
         }
       ]
     },
