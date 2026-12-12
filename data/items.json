@@ -5842,9 +5842,13 @@
       "forItem": "SFC-003",
       "title": "ドラゴンボールZ 超武闘伝2（Vジャンプブックス ゲームシリーズ）",
       "release": {
-        "value": "1994-01",
-        "status": "reference",
+        "value": "1994-01-25",
+        "status": "confirmed",
         "sources": [
+          {
+            "title": "購入した現物の奥付（メルカリの出品写真）",
+            "url": "https://28yu.github.io/DRAGON-BALL/assets/images/items/GUIDE-010/colophon.jpg"
+          },
           {
             "title": "国立国会図書館サーチ ドラゴンボールZ超武闘伝2",
             "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002294905"
@@ -5866,8 +5870,12 @@
       },
       "publisher": {
         "value": "集英社",
-        "status": "reference",
+        "status": "confirmed",
         "sources": [
+          {
+            "title": "購入した現物の裏表紙（メルカリの出品写真）",
+            "url": "https://28yu.github.io/DRAGON-BALL/assets/images/items/GUIDE-010/back.jpg"
+          },
           {
             "title": "国立国会図書館サーチ ドラゴンボールZ超武闘伝2",
             "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002294905"
@@ -5935,31 +5943,45 @@
         "note": ""
       },
       "ownership": {
-        "status": "not_owned",
-        "checkedAt": "2026-11-07",
-        "note": ""
+        "status": "owned",
+        "checkedAt": "2026-12-12",
+        "note": "入手先：メルカリ"
       },
       "condition": {
         "box": null,
         "manual": null,
         "obi": null,
-        "extras": null,
-        "overall": null,
-        "note": ""
+        "extras": "袋とじ「秘密情報」1・2（開封済み）。ハガキの有無は未確認",
+        "overall": "やや傷や汚れあり（出品時の状態）",
+        "note": "出品の説明と写真による。1994年1月25日の第1刷（初版）。出品の説明では「中身は綺麗」「袋とじ1と2をきれいに開いていないので、縁に多少の凸凹がある」。"
       },
-      "purchases": [],
+      "purchases": [
+        {
+          "date": null,
+          "price": 800,
+          "shipping": null,
+          "shop": "メルカリ",
+          "note": "800円。送料込みかどうかは未確認（売り切れ後のページに表示なし）。購入日は未確認（2026-12-12 に受け取りの連絡）。出品タイトル「初版　ドラゴンボールZ 超武闘伝2 Vジャンプブックス 攻略本」。"
+        }
+      ],
       "marketPrices": [],
       "references": [],
       "images": [
         {
           "path": "assets/images/items/GUIDE-010/front.jpg",
-          "caption": "表紙（参考画像）",
-          "kind": "reference"
+          "caption": "表紙"
         },
         {
           "path": "assets/images/items/GUIDE-010/back.jpg",
-          "caption": "裏表紙（参考画像）",
-          "kind": "reference"
+          "caption": "裏表紙"
+        },
+        {
+          "path": "assets/images/items/GUIDE-010/page-1.jpg",
+          "caption": "中身（隠しキャラコマンド大公開のページ）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-010/colophon.jpg",
+          "caption": "奥付（1994年1月25日 第1刷発行）"
         }
       ],
       "alerts": [],
@@ -5976,6 +5998,10 @@
         {
           "date": "2026-11-07",
           "change": "参考画像（裏表紙）を登録（2026-11-07 オーナー指示でネットから取得）。出典 https://page.auctions.yahoo.co.jp/jp/auction/m1228111213"
+        },
+        {
+          "date": "2026-12-12",
+          "change": "購入を記録（メルカリ、800円、受け取り済み）。所持状況を「所持」に変更（オーナー指示）。参考画像を、購入した現物のメルカリの出品写真4枚に差し替え。商品の状態を出品の説明と写真にもとづいて登録。奥付で発売日（1994-01-25 第1刷）、裏表紙で発行元（集英社）を確認。出品ページ https://jp.mercari.com/item/m69865505965"
         }
       ]
     },
@@ -6186,9 +6212,13 @@
       "forItem": "SFC-004",
       "title": "ドラゴンボールZ 超武闘伝3 読めば必ず強くなる!!!（Vジャンプブックス ゲームシリーズ）",
       "release": {
-        "value": "1994-11",
-        "status": "reference",
+        "value": "1994-11-07",
+        "status": "confirmed",
         "sources": [
+          {
+            "title": "購入した現物の奥付（メルカリの出品写真）",
+            "url": "https://28yu.github.io/DRAGON-BALL/assets/images/items/GUIDE-013/colophon.jpg"
+          },
           {
             "title": "国立国会図書館サーチ ドラゴンボールZ超武闘伝3 : 読めば必ず強くなる!!!",
             "url": "https://ndlsearch.ndl.go.jp/books/R100000128-IB16128728"
@@ -6206,8 +6236,12 @@
       },
       "publisher": {
         "value": "集英社",
-        "status": "reference",
+        "status": "confirmed",
         "sources": [
+          {
+            "title": "購入した現物の奥付（メルカリの出品写真）",
+            "url": "https://28yu.github.io/DRAGON-BALL/assets/images/items/GUIDE-013/colophon.jpg"
+          },
           {
             "title": "国立国会図書館サーチ ドラゴンボールZ超武闘伝3 : 読めば必ず強くなる!!!",
             "url": "https://ndlsearch.ndl.go.jp/books/R100000128-IB16128728"
@@ -6267,31 +6301,65 @@
         "note": ""
       },
       "ownership": {
-        "status": "not_owned",
-        "checkedAt": "2026-11-07",
-        "note": ""
+        "status": "owned",
+        "checkedAt": "2026-12-12",
+        "note": "入手先：メルカリ"
       },
       "condition": {
         "box": null,
         "manual": null,
         "obi": null,
         "extras": null,
-        "overall": null,
-        "note": ""
+        "overall": "傷や汚れあり（出品時の状態）",
+        "note": "出品の説明と写真による。1994年11月7日の第1刷（初版）。出品の説明では「読むことはできるが状態が悪い」「汚れや歪みなどがある」「カバーにも折れがある」（長期保管品）。"
       },
-      "purchases": [],
+      "purchases": [
+        {
+          "date": null,
+          "price": 600,
+          "shipping": null,
+          "shop": "メルカリ",
+          "note": "600円。送料込みかどうかは未確認（売り切れ後のページに表示なし）。購入日は未確認（2026-12-12 に受け取りの連絡）。出品タイトル「DRAGON BALL Z 超武闘伝3 Vジャンプブックス 長期保管品」。"
+        }
+      ],
       "marketPrices": [],
       "references": [],
       "images": [
         {
           "path": "assets/images/items/GUIDE-013/front.jpg",
-          "caption": "表紙（参考画像）",
-          "kind": "reference"
+          "caption": "表紙"
+        },
+        {
+          "path": "assets/images/items/GUIDE-013/extra-1.jpg",
+          "caption": "表紙（斜めから）"
         },
         {
           "path": "assets/images/items/GUIDE-013/back.jpg",
-          "caption": "裏表紙（参考画像）",
-          "kind": "reference"
+          "caption": "裏表紙"
+        },
+        {
+          "path": "assets/images/items/GUIDE-013/extra-2.jpg",
+          "caption": "裏表紙の角"
+        },
+        {
+          "path": "assets/images/items/GUIDE-013/spine-1.jpg",
+          "caption": "本の下側（裏表紙側から）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-013/spine-2.jpg",
+          "caption": "本の上側"
+        },
+        {
+          "path": "assets/images/items/GUIDE-013/spine-3.jpg",
+          "caption": "背表紙"
+        },
+        {
+          "path": "assets/images/items/GUIDE-013/extra-3.jpg",
+          "caption": "カバーの内側（折り返しを広げた絵）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-013/colophon.jpg",
+          "caption": "奥付（1994年11月7日 第1刷発行）"
         }
       ],
       "alerts": [],
@@ -6308,6 +6376,10 @@
         {
           "date": "2026-11-07",
           "change": "参考画像（裏表紙）を登録（2026-11-07 オーナー指示でネットから取得）。出典 https://page.auctions.yahoo.co.jp/jp/auction/s1234271648"
+        },
+        {
+          "date": "2026-12-12",
+          "change": "購入を記録（メルカリ、600円、受け取り済み）。所持状況を「所持」に変更（オーナー指示）。参考画像を、購入した現物のメルカリの出品写真9枚に差し替え。商品の状態を出品の説明と写真にもとづいて登録。奥付で発売日（1994-11-07 第1刷）と発行所（集英社。編集はホーム社、企画はVジャンプ編集部）を確認。出品ページ https://jp.mercari.com/item/m67079928724"
         }
       ]
     },
