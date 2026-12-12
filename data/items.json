@@ -2,7 +2,7 @@
   "meta": {
     "title": "DRAGON BALL COLLECTION",
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-12",
     "description": "収集対象の商品データの原本。サイトはこのファイルだけを読み込んで表示する。項目の意味は docs/data-spec.md を参照。"
   },
   "categories": [
@@ -5659,19 +5659,27 @@
         "note": ""
       },
       "ownership": {
-        "status": "not_owned",
-        "checkedAt": "2026-11-07",
-        "note": ""
+        "status": "owned",
+        "checkedAt": "2026-12-12",
+        "note": "入手先：りもったい（Amazon出品）"
       },
       "condition": {
         "box": null,
         "manual": null,
         "obi": null,
-        "extras": null,
-        "overall": null,
-        "note": ""
+        "extras": "付属品は問題なし（出品の説明）",
+        "overall": "カバー・本体とも多少のキズ・ヨゴレあり（出品の説明）",
+        "note": "納品書の商品説明による。届いた現物の詳しい状態は未確認。"
       },
-      "purchases": [],
+      "purchases": [
+        {
+          "date": null,
+          "price": 163,
+          "shipping": 257,
+          "shop": "りもったい（Amazon出品）",
+          "note": "商品163円＋配送料257円（合計420円）。注文日は未確認（納品書の発送予定日は2026-12-09）。受け取り済み。"
+        }
+      ],
       "marketPrices": [],
       "references": [],
       "images": [
@@ -5700,6 +5708,10 @@
         {
           "date": "2026-11-07",
           "change": "参考画像（裏表紙）を登録（2026-11-07 オーナー指示でネットから取得）。出典 https://page.auctions.yahoo.co.jp/jp/auction/g1239995545"
+        },
+        {
+          "date": "2026-12-12",
+          "change": "Amazonマーケットプレイスのりもったいで購入（163円＋配送料257円、受け取り済み）。所持状況を「所持」に変更し、購入記録と商品の状態（納品書の商品説明）を登録（オーナー指示）"
         }
       ]
     },
