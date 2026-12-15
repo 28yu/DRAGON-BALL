@@ -3,6 +3,10 @@
 # data/market-history.json・data/listings.json に変化があれば main に記録する。
 # GitHub の「Actions」タブから手動で実行することもできる（Run workflow）。
 # 取得プログラム（tools/market/）を更新して main に送ったときにも自動で実行される。
+#
+# 2026-12-15 見直し：対象が増えて全体が60分を超え、毎回打ち切られて何も保存されない状態が
+# 2026-11-17 から続いていた。相場は取得したらすぐ保存し、出品中の一覧には別に制限時間を付けて、
+# 一覧が長引いても相場の記録が失われないようにした。
 name: 中古相場の自動取得
 
 on:
@@ -26,8 +30,8 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    # フィギュア1体ずつも取得するため（約110件、サイトごとに数秒の間隔をあける）余裕を持たせる
-    timeout-minutes: 60
+    # 相場（約40分）＋出品中の一覧（最大50分）。サイトごとに数秒の間隔をあけるため時間がかかる
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -36,34 +40,27 @@ jobs:
           node-version: "22"
 
       - name: 相場を取得
+        timeout-minutes: 60
         env:
           RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
           RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
         run: node tools/market/collect.mjs
 
-      # 出品中の一覧（2026-10-08 追加）。失敗しても相場の記録は保存する
+      # 相場は取得できた時点で保存する（このあとの出品中の一覧が失敗・時間切れになっても失われないように）
+      - name: 相場の記録を保存
+        run: |
+          node tools/validate.mjs
+          bash .github/workflows/save-data.sh "中古相場を自動更新" data/market-history.json
+
+      # 出品中の一覧（2026-10-08 追加）。失敗・時間切れでも相場の記録はすでに保存済み
       - name: 出品中の一覧を取得
+        id: listings
         continue-on-error: true
+        timeout-minutes: 50
         run: node tools/market/listings.mjs
 
-      - name: データチェック
-        run: node tools/validate.mjs
-
-      - name: 変更があれば記録
+      - name: 出品中の一覧を保存
+        if: steps.listings.outcome == 'success'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data/market-history.json data/listings.json
-          if git diff --cached --quiet; then
-            echo "変更なし"
-          else
-            git commit -m "中古相場を自動更新（$(TZ=Asia/Tokyo date +%Y-%m-%d)）"
-            # 取得中（十数分）に main へ別の変更が送られていると送信が拒否されるため、
-            # 最新を取り込んでから送る。ぶつかったときは間隔をあけて最大4回やり直す
-            for i in 1 2 3 4; do
-              git pull --rebase origin main && git push origin HEAD:main && exit 0
-              echo "送信できなかったため $((i * 10)) 秒後にやり直します"
-              sleep $((i * 10))
-            done
-            exit 1
-          fi
+          node tools/validate.mjs
+          bash .github/workflows/save-data.sh "出品中の一覧を自動更新" data/listings.json
