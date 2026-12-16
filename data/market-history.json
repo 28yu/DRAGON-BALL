@@ -3,7 +3,7 @@
     "description": "中古相場の自動取得履歴（tools/market/collect.mjs が1日1回更新）。手で編集しない。",
     "lastRun": {
       "date": "2026-12-16",
-      "startedAt": "2026-12-15T15:14:50.962Z",
+      "startedAt": "2026-12-16T09:30:48.753Z",
       "sources": {
         "rakuten": {
           "label": "楽天市場（出品中）",
@@ -15,8 +15,8 @@
         },
         "yahoo": {
           "label": "ヤフオク（落札済み）",
-          "ok": 221,
-          "empty": 61,
+          "ok": 219,
+          "empty": 63,
           "skipped": 0,
           "failed": 0,
           "messages": []
@@ -33,8 +33,8 @@
         },
         "bookoff": {
           "label": "ブックオフ（出品中）",
-          "ok": 15,
-          "empty": 267,
+          "ok": 18,
+          "empty": 264,
           "skipped": 0,
           "failed": 0,
           "messages": []
@@ -50,7 +50,7 @@
           ]
         }
       },
-      "finishedAt": "2026-12-15T15:53:24.030Z"
+      "finishedAt": "2026-12-16T10:09:08.404Z"
     },
     "updatedAt": "2026-12-16"
   },
@@ -328082,12 +328082,17 @@
       "id": "DBC-005-08",
       "source": "yahoo",
       "kind": "sold",
-      "count": 5,
+      "count": 6,
       "min": 5060,
-      "median": 6435,
+      "median": 6718,
       "max": 9001,
       "searchUrl": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%89%E3%83%A9%E3%82%AB%E3%83%97%20%E5%A4%A9%E4%B8%8B%E4%B8%80%E6%AD%A6%E9%81%93%E4%BC%9A%E7%B7%A8%20%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%E3%83%91%E3%83%BC%E3%83%84&va=%E3%83%89%E3%83%A9%E3%82%AB%E3%83%97%20%E5%A4%A9%E4%B8%8B%E4%B8%80%E6%AD%A6%E9%81%93%E4%BC%9A%E7%B7%A8%20%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%E3%83%91%E3%83%BC%E3%83%84&b=1",
       "samples": [
+        {
+          "title": "ドラゴンボールカプセル　熱闘天下一武道会編　ボーナスパーツ　孫悟飯　 ドラカプ 孫悟空　ピッコロ",
+          "price": 7450,
+          "url": null
+        },
         {
           "title": "[人気] メガハウス ドラゴンボールカプセル・ネオ 熱闘・天下一武道会編 ボーナスパーツ エンディングシーン | フィギュア N mP072a",
           "price": 5060,
@@ -328097,11 +328102,6 @@
           "title": "ドラゴンボールカプセル　天下一武道会編 ボーナスパーツ 完成品 エンディングシーン 孫悟飯 悟空 ピッコロ ドラカプ 鳥山明",
           "price": 7000,
           "url": null
-        },
-        {
-          "title": "[人気] ドラゴンボールカプセル・ネオ 熱闘・天下一武道会編 ボーナスパーツ エンディングシーン | フィギュア J mN465a",
-          "price": 6435,
-          "url": "https://auctions.yahoo.co.jp/jp/auction/j1239972250"
         }
       ]
     },
@@ -331887,18 +331887,12 @@
       "id": "DBC-016-07",
       "source": "yahoo",
       "kind": "sold",
-      "count": 1,
-      "min": 2100,
-      "median": 2100,
-      "max": 2100,
+      "count": 0,
+      "min": null,
+      "median": null,
+      "max": null,
       "searchUrl": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%20%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%20%E4%BA%80%E4%BB%99%E4%BA%BA%20%E3%83%8A%E3%83%9F&va=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%20%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%20%E4%BA%80%E4%BB%99%E4%BA%BA%20%E3%83%8A%E3%83%9F&b=1",
-      "samples": [
-        {
-          "title": "ナミ＆亀仙人 彩色版 ドラゴンボールカプセル・ネオ with ワンピース フィギュア",
-          "price": 2100,
-          "url": "https://auctions.yahoo.co.jp/jp/auction/o1234016394"
-        }
-      ]
+      "samples": []
     },
     {
       "date": "2026-12-16",
@@ -333674,18 +333668,12 @@
       "id": "DBC-021-07",
       "source": "yahoo",
       "kind": "sold",
-      "count": 1,
-      "min": 500,
-      "median": 500,
-      "max": 500,
+      "count": 0,
+      "min": null,
+      "median": null,
+      "max": null,
       "searchUrl": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%20%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%20%E6%88%A6%E6%85%84%E3%81%AE%E6%88%A6%E3%81%84%20%E3%82%BB%E3%83%AB%E7%B7%A8%20%E6%82%9F%E9%A3%AF%20%E3%82%BB%E3%83%AB&va=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%20%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%20%E6%88%A6%E6%85%84%E3%81%AE%E6%88%A6%E3%81%84%20%E3%82%BB%E3%83%AB%E7%B7%A8%20%E6%82%9F%E9%A3%AF%20%E3%82%BB%E3%83%AB&b=1",
-      "samples": [
-        {
-          "title": "ドラゴンボール フィギュア ドラカプ 超サイヤ人 ドラゴンボールZ 戦慄の戦い セル 孫悟飯",
-          "price": 500,
-          "url": "https://auctions.yahoo.co.jp/jp/auction/x1240540140"
-        }
-      ]
+      "samples": []
     },
     {
       "date": "2026-12-16",
@@ -336785,7 +336773,7 @@
       "kind": "listing",
       "count": 13,
       "min": 460,
-      "median": 4080,
+      "median": 4580,
       "max": 29800,
       "searchUrl": "https://search.rakuten.co.jp/search/mall/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%E7%A5%9E%E9%BE%8D%E3%81%AE%E8%AC%8E%20%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3/"
     },
@@ -336807,7 +336795,7 @@
       "id": "FC-001",
       "source": "yahoo",
       "kind": "sold",
-      "count": 37,
+      "count": 38,
       "min": 1,
       "median": 1000,
       "max": 26000,
@@ -336831,14 +336819,19 @@
         {
           "key": "loose",
           "label": "箱なし（ソフトのみ等）",
-          "count": 21,
+          "count": 22,
           "min": 1,
-          "median": 330,
+          "median": 340,
           "max": 6339
         }
       ],
       "searchUrl": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%E7%A5%9E%E9%BE%8D%E3%81%AE%E8%AC%8E%20%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3&va=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%E7%A5%9E%E9%BE%8D%E3%81%AE%E8%AC%8E%20%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3&b=1",
       "samples": [
+        {
+          "title": "ファミコン ドラゴンボール 神龍の謎 BANDAIレトロゲーム　動作確認済み",
+          "price": 450,
+          "url": null
+        },
         {
           "title": "【箱付き】ドラゴンボール 神龍の謎 ファミコン FC",
           "price": 1100,
@@ -336848,11 +336841,6 @@
           "title": "FC ファミコン ドラゴンボール 神龍の謎 バンダイ ソフト",
           "price": 670,
           "url": null
-        },
-        {
-          "title": "ファミコン ドラゴンボール 神龍の謎 ゲームソフト BANDAI バンダイ 中古品",
-          "price": 5000,
-          "url": "https://auctions.yahoo.co.jp/jp/auction/o1254434508"
         }
       ]
     },
@@ -338243,12 +338231,18 @@
       "id": "GUIDE-016",
       "source": "bookoff",
       "kind": "listing",
-      "count": 0,
-      "min": null,
-      "median": null,
-      "max": null,
+      "count": 1,
+      "min": 550,
+      "median": 550,
+      "max": 550,
       "searchUrl": "https://shopping.bookoff.co.jp/search/keyword/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%E6%9C%80%E5%BC%B7%E6%A0%BC%E9%97%98BIBLE",
-      "samples": []
+      "samples": [
+        {
+          "title": "DRAGON BALL 最強格闘BIBLE ファイナルバウト 偉大なるドラゴンボール伝説 ハイバーディメンション Vジャンプブックス",
+          "price": 550,
+          "url": "https://shopping.bookoff.co.jp/used/0017035399"
+        }
+      ]
     },
     {
       "date": "2026-12-16",
@@ -338294,12 +338288,23 @@
       "id": "SFC-001",
       "source": "bookoff",
       "kind": "listing",
-      "count": 0,
-      "min": null,
-      "median": null,
-      "max": null,
+      "count": 2,
+      "min": 990,
+      "median": 2640,
+      "max": 4290,
       "searchUrl": "https://shopping.bookoff.co.jp/search/keyword/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%ABZ%20%E8%B6%85%E3%82%B5%E3%82%A4%E3%83%A4%E4%BC%9D%E8%AA%AC%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3",
-      "samples": []
+      "samples": [
+        {
+          "title": "ドラゴンボールZ 超サイヤ伝説",
+          "price": 4290,
+          "url": "https://shopping.bookoff.co.jp/used/0000984682"
+        },
+        {
+          "title": "【※箱説なし※】ドラゴンボールZ 超サイヤ伝説",
+          "price": 990,
+          "url": "https://shopping.bookoff.co.jp/used/0017424420"
+        }
+      ]
     },
     {
       "date": "2026-12-16",
@@ -338712,12 +338717,23 @@
       "id": "SFC-006",
       "source": "bookoff",
       "kind": "listing",
-      "count": 0,
-      "min": null,
-      "median": null,
-      "max": null,
+      "count": 2,
+      "min": 1650,
+      "median": 5280,
+      "max": 8910,
       "searchUrl": "https://shopping.bookoff.co.jp/search/keyword/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%ABZ%20%E8%B6%85%E6%82%9F%E7%A9%BA%E4%BC%9D%20%E8%A6%9A%E9%86%92%E7%B7%A8%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3",
-      "samples": []
+      "samples": [
+        {
+          "title": "ドラゴンボールZ 超悟空伝覚醒編",
+          "price": 8910,
+          "url": "https://shopping.bookoff.co.jp/used/0000984871"
+        },
+        {
+          "title": "【※箱説なし※】ドラゴンボールZ 超悟空伝覚醒編",
+          "price": 1650,
+          "url": "https://shopping.bookoff.co.jp/used/0017424422"
+        }
+      ]
     },
     {
       "date": "2026-12-16",
@@ -338838,12 +338854,17 @@
           "label": "箱なし（ソフトのみ等）",
           "count": 32,
           "min": 341,
-          "median": 1290,
+          "median": 1330,
           "max": 29800
         }
       ],
       "searchUrl": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%ABZ%20HYPER%20DIMENSION%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3&va=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%ABZ%20HYPER%20DIMENSION%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3&b=1",
       "samples": [
+        {
+          "title": "スーパーファミコン ドラゴンボールZ ハイパーディメンション SFC",
+          "price": 1400,
+          "url": null
+        },
         {
           "title": "スーパーファミコン ドラゴンボールZ ハイパーディメンション ソフトのみ",
           "price": 1000,
@@ -338853,11 +338874,6 @@
           "title": "【箱付き】ドラゴンボールZハイパーディメンション スーパーファミコン SFC スーファミ",
           "price": 16148,
           "url": "https://auctions.yahoo.co.jp/jp/auction/u1255704788"
-        },
-        {
-          "title": "《美品》希少 ドラゴンボールZ ハイパーディメンション SFC スーパーファミコン",
-          "price": 29800,
-          "url": null
         }
       ]
     }
