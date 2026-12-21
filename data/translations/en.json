@@ -1586,5 +1586,14 @@
   "本の下側（裏表紙側から）": "Bottom edge of the book (from the back)",
   "本の上側": "Top edge of the book",
   "カバーの内側（折り返しを広げた絵）": "Inside of the dust jacket (artwork on the unfolded flap)",
-  "奥付（1994年11月7日 第1刷発行）": "Colophon (first printing, November 7, 1994)"
+  "奥付（1994年11月7日 第1刷発行）": "Colophon (first printing, November 7, 1994)",
+  "購入した現物の背表紙（メルカリの出品写真）": "Spine of the purchased copy (Mercari listing photo)",
+  "巻頭マップあり。巻末の袋とじは開封済み。ポスターの有無は未確認": "Opening map included. The sealed pages at the back have been opened. Whether the poster is included is unconfirmed",
+  "出品の説明と写真による。出品の説明では「初版」「状態は良好」「巻末袋閉じはきれいに開封済み」（奥付の写真はなく、初版かどうかは未確認）。": "Based on the listing description and photos. The listing describes it as \"first edition,\" \"in good condition,\" and \"the sealed pages at the back were opened neatly\" (there is no photo of the colophon, so whether it is a first edition is unconfirmed).",
+  "送料込み2,480円（らくらくメルカリ便・ネコポス、送料は出品者負担）。購入日は未確認（2026-12-21 に購入の連絡）。出品タイトル「ドラゴンボールZ2 激神フリーザ　ファミコン奥義大全書　攻略本」。": "¥2,480 including shipping (Rakuraku Mercari-bin / Nekopos, shipping paid by the seller). Purchase date unconfirmed (purchase reported on 2026-12-21). Listing title: \"ドラゴンボールZ2 激神フリーザ　ファミコン奥義大全書　攻略本\".",
+  "表紙の上側を斜めから（背の側）": "Upper part of the front cover at an angle (spine side)",
+  "表紙の下側を斜めから（背の側）": "Lower part of the front cover at an angle (spine side)",
+  "背表紙（上）": "Spine (top)",
+  "背表紙（下。ISBN の表示）": "Spine (bottom, showing the ISBN)",
+  "本の下側": "Bottom edge of the book"
 }

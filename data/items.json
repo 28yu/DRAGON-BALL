@@ -2,7 +2,7 @@
   "meta": {
     "title": "DRAGON BALL COLLECTION",
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-21",
     "description": "収集対象の商品データの原本。サイトはこのファイルだけを読み込んで表示する。項目の意味は docs/data-spec.md を参照。"
   },
   "categories": [
@@ -5148,8 +5148,12 @@
       },
       "isbn": {
         "value": "4-8342-1020-0",
-        "status": "reference",
+        "status": "confirmed",
         "sources": [
+          {
+            "title": "購入した現物の背表紙（メルカリの出品写真）",
+            "url": "https://28yu.github.io/DRAGON-BALL/assets/images/items/GUIDE-005/spine-2.jpg"
+          },
           {
             "title": "Wikipedia「ドラゴンボールZII 激神フリーザ!!」関連書籍",
             "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%ABZII_%E6%BF%80%E7%A5%9E%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B6!!"
@@ -5227,26 +5231,53 @@
         "note": ""
       },
       "ownership": {
-        "status": "not_owned",
-        "checkedAt": "2026-11-07",
-        "note": ""
+        "status": "owned",
+        "checkedAt": "2026-12-21",
+        "note": "入手先：メルカリ"
       },
       "condition": {
         "box": null,
         "manual": null,
         "obi": null,
-        "extras": null,
-        "overall": null,
-        "note": ""
+        "extras": "巻頭マップあり。巻末の袋とじは開封済み。ポスターの有無は未確認",
+        "overall": "目立った傷や汚れなし（出品時の状態）",
+        "note": "出品の説明と写真による。出品の説明では「初版」「状態は良好」「巻末袋閉じはきれいに開封済み」（奥付の写真はなく、初版かどうかは未確認）。"
       },
-      "purchases": [],
+      "purchases": [
+        {
+          "date": null,
+          "price": 2480,
+          "shipping": 0,
+          "shop": "メルカリ",
+          "note": "送料込み2,480円（らくらくメルカリ便・ネコポス、送料は出品者負担）。購入日は未確認（2026-12-21 に購入の連絡）。出品タイトル「ドラゴンボールZ2 激神フリーザ　ファミコン奥義大全書　攻略本」。"
+        }
+      ],
       "marketPrices": [],
       "references": [],
       "images": [
         {
           "path": "assets/images/items/GUIDE-005/front.jpg",
-          "caption": "表紙（参考画像）",
-          "kind": "reference"
+          "caption": "表紙"
+        },
+        {
+          "path": "assets/images/items/GUIDE-005/extra-1.jpg",
+          "caption": "表紙の上側を斜めから（背の側）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-005/extra-2.jpg",
+          "caption": "表紙の下側を斜めから（背の側）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-005/spine-1.jpg",
+          "caption": "背表紙（上）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-005/spine-2.jpg",
+          "caption": "背表紙（下。ISBN の表示）"
+        },
+        {
+          "path": "assets/images/items/GUIDE-005/extra-3.jpg",
+          "caption": "本の下側"
         },
         {
           "path": "assets/images/items/GUIDE-005/back.jpg",
@@ -5272,6 +5303,10 @@
         {
           "date": "2026-12-15",
           "change": "相場の自動取得の検索条件（market）を設定（ヤフオクの落札済みの検索で、関係のない出品・まとめ売り・雑誌本体などが外れることを確認）"
+        },
+        {
+          "date": "2026-12-21",
+          "change": "購入を記録（メルカリ、送料込み2,480円）。所持状況を「所持」に変更（オーナー指示）。表紙の参考画像を、購入した現物のメルカリの出品写真6枚に差し替え（裏表紙は出品写真にないため参考画像のまま）。商品の状態を出品の説明と写真にもとづいて登録。背表紙で ISBN（4-8342-1020-0）を確認。出品ページ https://jp.mercari.com/item/m45929811464"
         }
       ],
       "market": {
