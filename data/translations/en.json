@@ -738,7 +738,6 @@
   "ドラゴンボールZ 超武闘伝2 Z戦士養成講座!!（Vジャンプ 1994年2月号 別冊付録）": "Dragon Ball Z Super Butōden 2: Z Warrior Training Course!! (V Jump Feb. 1994 supplement)",
   "ヤフオク落札 【付録2冊完備】Vジャンプ 1994年2月号 鳥山明 ドラゴンボールZ 超武闘伝2 …（説明文に付録の名前あり）": "Yahoo! Auctions (sold): V Jump Feb. 1994 with both supplements, Dragon Ball Z Super Butōden 2 (supplement name in the description)",
   "ヤフオク落札 Vジャンプ 1994年2月号 別冊付録2冊付き ドラゴンボールZ 超武闘伝2 …": "Yahoo! Auctions (sold): V Jump Feb. 1994 with 2 supplements, Dragon Ball Z Super Butōden 2",
-  "雑誌の別冊付録（同じ号のもう1冊は幽☆遊☆白書）。付録の表紙の画像は見つかっていない。": "Magazine supplement (the other supplement in the same issue is Yu Yu Hakusho). No image of the supplement's cover has been found.",
   "ドラゴンボールZ 超武闘伝3 読めば必ず強くなる!!!（Vジャンプブックス ゲームシリーズ）": "Dragon Ball Z: Super Butōden 3 – Read It and You Will Get Stronger!!! (V Jump Books, Game Series)",
   "国立国会図書館サーチ ドラゴンボールZ超武闘伝3 : 読めば必ず強くなる!!!": "National Diet Library Search: Dragon Ball Z Super Butōden 3 – Read It and You Will Get Stronger!!!",
   "ヤフオク落札 初版 DRAGON BALL Z ドラゴンボールZ 超武闘伝3 SFC 攻略本 集英社": "Yahoo! Auctions (sold): first printing Dragon Ball Z Super Butōden 3 SFC strategy guide, Shueisha",
@@ -1595,5 +1594,7 @@
   "表紙の下側を斜めから（背の側）": "Lower part of the front cover at an angle (spine side)",
   "背表紙（上）": "Spine (top)",
   "背表紙（下。ISBN の表示）": "Spine (bottom, showing the ISBN)",
-  "本の下側": "Bottom edge of the book"
+  "本の下側": "Bottom edge of the book",
+  "雑誌の別冊付録（同じ号のもう1冊は幽☆遊☆白書）。表紙の題は「基礎から教える Z戦士養成講座!!」。": "Magazine supplement (the other supplement in the same issue is Yu Yu Hakusho). The title on the cover reads \"基礎から教える Z戦士養成講座!!\" (Z Warrior Training Course, Taught from the Basics!!).",
+  "同じ号の付録2冊（左がこの本、右は幽☆遊☆白書）": "The two supplements from the same issue (left: this book; right: Yu Yu Hakusho)"
 }

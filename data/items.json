@@ -6411,9 +6411,20 @@
       "purchases": [],
       "marketPrices": [],
       "references": [],
-      "images": [],
+      "images": [
+        {
+          "path": "assets/images/items/GUIDE-012/front.jpg",
+          "caption": "表紙（参考画像）",
+          "kind": "reference"
+        },
+        {
+          "path": "assets/images/items/GUIDE-012/listing.jpg",
+          "caption": "同じ号の付録2冊（左がこの本、右は幽☆遊☆白書）（参考画像）",
+          "kind": "reference"
+        }
+      ],
       "alerts": [],
-      "notes": "雑誌の別冊付録（同じ号のもう1冊は幽☆遊☆白書）。付録の表紙の画像は見つかっていない。",
+      "notes": "雑誌の別冊付録（同じ号のもう1冊は幽☆遊☆白書）。表紙の題は「基礎から教える Z戦士養成講座!!」。",
       "history": [
         {
           "date": "2026-11-07",
@@ -6422,6 +6433,10 @@
         {
           "date": "2026-12-15",
           "change": "相場の自動取得の検索条件（market）を設定（ヤフオクの落札済みの検索で、関係のない出品・まとめ売り・雑誌本体などが外れることを確認）"
+        },
+        {
+          "date": "2026-12-21",
+          "change": "参考画像（表紙、付録2冊を並べた写真）を登録（2026-12-21 オーナー指示でネットから取得。表紙は付録2冊の写真から切り出し）。出典 https://page.auctions.yahoo.co.jp/jp/auction/j1249096654"
         }
       ],
       "market": {
