@@ -1,12 +1,12 @@
 {
  "meta": {
   "description": "いま出品中の物の一覧（tools/market/listings.mjs が1日1回上書きする）。手で編集しない。",
-  "updatedAt": "2026-12-23T02:40:05.035Z",
+  "updatedAt": "2026-12-24T02:43:59.017Z",
   "sources": {
    "yahoo": {
     "label": "ヤフオク（出品中）",
-    "ok": 239,
-    "empty": 43,
+    "ok": 238,
+    "empty": 44,
     "skipped": 0,
     "failed": 0,
     "messages": []
@@ -45,6 +45,28 @@
    ]
   },
   {
+   "id": "yahoo:g1224091002",
+   "site": "yahoo",
+   "title": "G3 ドラゴンボール DRAGON BALL Z 強襲！サイヤ人",
+   "price": 1,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798092463,
+   "shipping": 1350,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/g1224091002",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-004"
+    }
+   ]
+  },
+  {
    "id": "yahoo:g1254480023",
    "site": "yahoo",
    "title": "【1円】FC ドラゴンボールZ3烈戦人造人間 ゲームソフト 未検品 ケース無し ファミコン 1A0510-066ue/F8",
@@ -52,7 +74,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028479,
+   "endTime": 1798287679,
    "shipping": 370,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1254480023",
@@ -96,7 +118,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027481,
+   "endTime": 1798373081,
    "shipping": 370,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1253575180",
@@ -111,6 +133,28 @@
    ]
   },
   {
+   "id": "yahoo:k1254057196",
+   "site": "yahoo",
+   "title": "【1円】FC ファミコン ドラゴンボールZ 強襲!サイヤ人 ゲームソフト 未検品 1A0402-044su/F8",
+   "price": 1,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798376002,
+   "shipping": 370,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1254057196",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-004"
+    }
+   ]
+  },
+  {
    "id": "yahoo:m1223520792",
    "site": "yahoo",
    "title": "G1329 DRAGONBALLZⅡ 激神フリーザ",
@@ -118,7 +162,7 @@
    "buyNow": 500,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798003197,
+   "endTime": 1798089597,
    "shipping": 1350,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/m1223520792",
@@ -133,28 +177,6 @@
    ]
   },
   {
-   "id": "yahoo:n1247098404",
-   "site": "yahoo",
-   "title": "【1円】SFC スーパーファミコン ドラゴンボールZ 超武闘伝2 未検品 1A0521-031tt/F8",
-   "price": 1,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798115446,
-   "shipping": 370,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/n1247098404",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-003"
-    }
-   ]
-  },
-  {
    "id": "yahoo:n1251415785",
    "site": "yahoo",
    "title": "【1円】SFC スーパーファミコン ドラゴンボールZ 超武闘伝 ゲームソフト 未検品 1A0426-101su/F8",
@@ -162,7 +184,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027845,
+   "endTime": 1798373445,
    "shipping": 370,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1251415785",
@@ -184,7 +206,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028109,
+   "endTime": 1798287310,
    "shipping": 370,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1254482997",
@@ -250,7 +272,7 @@
    "buyNow": 500,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798006043,
+   "endTime": 1798092443,
    "shipping": 1350,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1223520533",
@@ -265,6 +287,28 @@
    ]
   },
   {
+   "id": "yahoo:t1229967946",
+   "site": "yahoo",
+   "title": "ドラゴンボールZ 強襲!サイヤ人 商品説明必読！！",
+   "price": 1,
+   "buyNow": 198,
+   "bids": 0,
+   "format": "auction_buynow",
+   "endTime": 1798203449,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1229967946",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-004"
+    }
+   ]
+  },
+  {
    "id": "yahoo:v1251422191",
    "site": "yahoo",
    "title": "【1円】SFC スーパーファミコン ドラゴンボールZ 超武闘伝2 ゲームソフト 未検品 1A0426-092su/F8",
@@ -272,7 +316,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029703,
+   "endTime": 1798288903,
    "shipping": 370,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1251422191",
@@ -287,6 +331,28 @@
    ]
   },
   {
+   "id": "yahoo:v1252698076",
+   "site": "yahoo",
+   "title": "【1円】FC ドラゴンボールZ 強襲!サイヤ人 ゲームソフト 未検品 ケース無し ファミコン 1A0421-012ue/F8",
+   "price": 1,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798288997,
+   "shipping": 370,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/v1252698076",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-004"
+    }
+   ]
+  },
+  {
    "id": "yahoo:w1223515831",
    "site": "yahoo",
    "title": "G1088 DRAGONBALLZⅡ 激神フリーザ",
@@ -294,7 +360,7 @@
    "buyNow": 500,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798003117,
+   "endTime": 1798089517,
    "shipping": 1350,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1223515831",
@@ -309,6 +375,28 @@
    ]
   },
   {
+   "id": "yahoo:w1255019489",
+   "site": "yahoo",
+   "title": "【1円】SFC ドラゴンボールZ 超武闘伝2 ゲームソフト 未検品 スーパーファミコン スーファミ 1A0503-018in/F8",
+   "price": 1,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798286747,
+   "shipping": 370,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1255019489",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-003"
+    }
+   ]
+  },
+  {
    "id": "yahoo:1256646785",
    "site": "yahoo",
    "title": "【FC・ファミコン】 ドラゴンボール 3 悟空伝 DRAGON BALL 3",
@@ -316,7 +404,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798025780,
+   "endTime": 1798544180,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1256646785",
@@ -380,9 +468,9 @@
    "title": "ドラゴンボールＺ 超武闘伝 ♪動作確認済♪５本まで同梱可♪ SFC スーパーファミコン",
    "price": 98,
    "buyNow": null,
-   "bids": 0,
+   "bids": 1,
    "format": "auction",
-   "endTime": 1798032283,
+   "endTime": 1798377749,
    "shipping": 240,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/p1254644168",
@@ -415,50 +503,6 @@
    "matches": [
     {
      "id": "SFC-002"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:g1256628776",
-   "site": "yahoo",
-   "title": "B0138 中古品◇SFC ドラゴンボールZ 超武闘伝 ソフトのみ",
-   "price": 100,
-   "buyNow": null,
-   "bids": 1,
-   "format": "auction",
-   "endTime": 1798015759,
-   "shipping": 140,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/g1256628776",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-002"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:t1234248316",
-   "site": "yahoo",
-   "title": "DRAGONBALL 神龍の謎 (ドラゴンボール シェンロン)",
-   "price": 100,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798020165,
-   "shipping": 210,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/t1234248316",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-001"
     }
    ]
   },
@@ -574,6 +618,72 @@
    ]
   },
   {
+   "id": "yahoo:r1257435915",
+   "site": "yahoo",
+   "title": "ドラゴンボールＺ 超武闘伝２ ♪動作確認済♪５本まで同梱可♪ SFC スーパーファミコン",
+   "price": 120,
+   "buyNow": null,
+   "bids": 1,
+   "format": "auction",
+   "endTime": 1798377613,
+   "shipping": 240,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1257435915",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-003"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:u1257439801",
+   "site": "yahoo",
+   "title": "ドラゴンボールＺ 強襲サイヤ人【動作確認済】８本まで同梱可 簡易清掃済 FC ファミコン",
+   "price": 120,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798376610,
+   "shipping": 240,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1257439801",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-004"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:w1257425140",
+   "site": "yahoo",
+   "title": "ドラゴンボール 神龍の謎【動作確認済】８本まで同梱可 簡易清掃済 FC ファミコン",
+   "price": 120,
+   "buyNow": null,
+   "bids": 1,
+   "format": "auction",
+   "endTime": 1798376563,
+   "shipping": 240,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1257425140",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-001"
+    }
+   ]
+  },
+  {
    "id": "yahoo:x1090073353",
    "site": "yahoo",
    "title": "SFC ドラゴンボールZ超サイヤ伝説 起動確認済み 同梱発送歓迎です。",
@@ -603,7 +713,7 @@
    "buyNow": 124,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798039024,
+   "endTime": 1798643824,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1197745575",
@@ -625,7 +735,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027404,
+   "endTime": 1798202350,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1241555734",
@@ -647,7 +757,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028212,
+   "endTime": 1798201564,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1241556595",
@@ -669,7 +779,7 @@
    "buyNow": 135,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798009571,
+   "endTime": 1798268771,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1226238423",
@@ -687,11 +797,11 @@
    "id": "yahoo:v1235441851",
    "site": "yahoo",
    "title": "SFC スーパーファミコン ドラゴンボールZ 超悟空伝 突激編 ソフトのみ 起動確認済",
-   "price": 141,
+   "price": 138,
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029700,
+   "endTime": 1798202501,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1235441851",
@@ -772,6 +882,28 @@
    ]
   },
   {
+   "id": "yahoo:t1257428267",
+   "site": "yahoo",
+   "title": "ドラゴンボール３悟空伝【動作確認済】８本まで同梱可 簡易清掃済 FC ファミコン",
+   "price": 150,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798376603,
+   "shipping": 240,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1257428267",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-003"
+    }
+   ]
+  },
+  {
    "id": "yahoo:u1248572507",
    "site": "yahoo",
    "title": "【SFC】ドラゴンボールZ 超武闘伝2 ソフトのみ",
@@ -823,7 +955,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030923,
+   "endTime": 1798117323,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1160569255",
@@ -867,7 +999,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027571,
+   "endTime": 1798201686,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1243904013",
@@ -977,7 +1109,7 @@
    "buyNow": 190,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027382,
+   "endTime": 1798113782,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1248753880",
@@ -999,7 +1131,7 @@
    "buyNow": 190,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798028416,
+   "endTime": 1798114816,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1252992240",
@@ -1021,7 +1153,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030914,
+   "endTime": 1798117314,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1213137227",
@@ -1032,6 +1164,28 @@
    "matches": [
     {
      "id": "FC-001"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:v1257430255",
+   "site": "yahoo",
+   "title": "ドラゴンボールＺ 超サイヤ伝説 ♪動作確認済♪５本まで同梱可♪ SFC スーパーファミコン",
+   "price": 198,
+   "buyNow": null,
+   "bids": 1,
+   "format": "auction",
+   "endTime": 1798377581,
+   "shipping": 240,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/v1257430255",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-001"
     }
    ]
   },
@@ -1058,24 +1212,46 @@
    ]
   },
   {
-   "id": "yahoo:g438169893",
+   "id": "yahoo:b1144682097",
    "site": "yahoo",
-   "title": "ＦＮ ドラゴンボール 神龍の謎 （中古商品） 同梱可能です。",
+   "title": "FC / ファミリーコンピュータ ファミコン ドラゴンボールZ 強襲！ サイヤ人 ソフトのみ 中古品",
    "price": 200,
-   "buyNow": 300,
+   "buyNow": null,
    "bids": 0,
-   "format": "auction_buynow",
-   "endTime": 1798032194,
-   "shipping": 180,
+   "format": "auction",
+   "endTime": 1798206841,
+   "shipping": null,
    "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/g438169893",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1144682097",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
    },
    "matches": [
     {
-     "id": "FC-001"
+     "id": "FC-004"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:h1253667459",
+   "site": "yahoo",
+   "title": "スーパーファミコン ドラゴンボールZ 超武闘伝2 SHVC-EF ソフトのみ 中古品",
+   "price": 200,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798285278,
+   "shipping": 230,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1253667459",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-003"
     }
    ]
   },
@@ -1175,7 +1351,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029536,
+   "endTime": 1798115936,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1255948772",
@@ -1208,6 +1384,28 @@
    "matches": [
     {
      "id": "DBC-021-04"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:r1253677208",
+   "site": "yahoo",
+   "title": "スーパーファミコン ドラゴンボールZ 超武闘伝3 中古品",
+   "price": 200,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798285289,
+   "shipping": 230,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1253677208",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-004"
     }
    ]
   },
@@ -1351,7 +1549,7 @@
    "buyNow": 300,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798031678,
+   "endTime": 1798204479,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1236806689",
@@ -1362,6 +1560,28 @@
    "matches": [
     {
      "id": "FC-001"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:w1249535219",
+   "site": "yahoo",
+   "title": "即決 FC ドラゴンボール3 悟空伝 作動確認済 同梱可 クリーニング済",
+   "price": 200,
+   "buyNow": 200,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798291755,
+   "shipping": 240,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1249535219",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-003"
     }
    ]
   },
@@ -1384,28 +1604,6 @@
    "matches": [
     {
      "id": "FC-003"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:r1220796732",
-   "site": "yahoo",
-   "title": "SFCソフト【ドラゴンボールZ超武闘伝2】5本まで送料240円",
-   "price": 220,
-   "buyNow": 220,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798209206,
-   "shipping": 240,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/r1220796732",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-003"
     }
    ]
   },
@@ -1461,76 +1659,10 @@
    "buyNow": 240,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1797994482,
+   "endTime": 1798512882,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1189587712",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-004"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:j1189578915",
-   "site": "yahoo",
-   "title": "ドラゴンボールZ 強襲!サイヤ人 同梱可能★即売★多数出品中★",
-   "price": 240,
-   "buyNow": 240,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1797994486,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/j1189578915",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-004"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:k1189880161",
-   "site": "yahoo",
-   "title": "ドラゴンボールZ 強襲!サイヤ人 同梱可能★即売★多数出品中",
-   "price": 240,
-   "buyNow": 240,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798164687,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/k1189880161",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-004"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:x1189577411",
-   "site": "yahoo",
-   "title": "ドラゴンボールZ 強襲!サイヤ人 ★同梱可能★即売★多数出品中★",
-   "price": 240,
-   "buyNow": 240,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1797994486,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/x1189577411",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
@@ -1549,7 +1681,7 @@
    "buyNow": 250,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798008760,
+   "endTime": 1798354360,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1255246263",
@@ -1608,6 +1740,28 @@
    ]
   },
   {
+   "id": "yahoo:p1169534591",
+   "site": "yahoo",
+   "title": "FC ドラゴンボールZ 強襲!サイヤ人 ファミコン",
+   "price": 250,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798196626,
+   "shipping": 240,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1169534591",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-004"
+    }
+   ]
+  },
+  {
    "id": "yahoo:t1248335478",
    "site": "yahoo",
    "title": "FC ファミコン ドラゴンボール3 悟空伝 inn",
@@ -1615,7 +1769,7 @@
    "buyNow": 250,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798025770,
+   "endTime": 1798630571,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1248335478",
@@ -1769,7 +1923,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032899,
+   "endTime": 1798119300,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1256505128",
@@ -1784,28 +1938,6 @@
    ]
   },
   {
-   "id": "yahoo:1154507615",
-   "site": "yahoo",
-   "title": "【何本でも送料230円！出品多数】ドラゴンボール3 悟空伝 DRAGON BALL 3 ファミコン FC ソフト り40ハ 動作確認済み",
-   "price": 280,
-   "buyNow": 280,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798027244,
-   "shipping": 230,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/1154507615",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-003"
-    }
-   ]
-  },
-  {
    "id": "yahoo:1206688726",
    "site": "yahoo",
    "title": "【何本でも送料230円！出品多数】ドラゴンボールZ 強襲！サイヤ人 DRAGON BALL Z ファミコン FC ソフト 霜1レ 動作確認済み",
@@ -1813,7 +1945,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798030737,
+   "endTime": 1798117137,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1206688726",
@@ -1828,6 +1960,28 @@
    ]
   },
   {
+   "id": "yahoo:c1112487412",
+   "site": "yahoo",
+   "title": "ドラゴンボール神龍の謎 ファミコン FCナナリスト",
+   "price": 280,
+   "buyNow": 280,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798287121,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1112487412",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-001"
+    }
+   ]
+  },
+  {
    "id": "yahoo:f1104807825",
    "site": "yahoo",
    "title": "ドラゴンボール神龍の謎 ファミコン FCナナリスト",
@@ -1835,7 +1989,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798024091,
+   "endTime": 1798542491,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1104807825",
@@ -1857,32 +2011,10 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798030754,
+   "endTime": 1798117154,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1152151467",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-004"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:f1179144275",
-   "site": "yahoo",
-   "title": "【何本でも送料230円！出品多数】 ドラゴンボールZ 強襲！サイヤ人 DRAGON BALL Z ファミコン FC ソフト ぬ3ナ 動作確認済み",
-   "price": 280,
-   "buyNow": 280,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798030742,
-   "shipping": 230,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/f1179144275",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
@@ -1901,7 +2033,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798033731,
+   "endTime": 1798120131,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1257169230",
@@ -1923,7 +2055,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027232,
+   "endTime": 1798113632,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1160689826",
@@ -1945,7 +2077,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798030772,
+   "endTime": 1798117172,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1201157199",
@@ -1967,7 +2099,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027251,
+   "endTime": 1798113651,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1204315976",
@@ -1989,7 +2121,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798030799,
+   "endTime": 1798117199,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1240743414",
@@ -2011,7 +2143,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798030781,
+   "endTime": 1798117182,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1164617955",
@@ -2033,7 +2165,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798030783,
+   "endTime": 1798117183,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1152297693",
@@ -2055,7 +2187,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798032757,
+   "endTime": 1798119157,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1255468415",
@@ -2092,28 +2224,6 @@
    ]
   },
   {
-   "id": "yahoo:s1153061344",
-   "site": "yahoo",
-   "title": "【何本でも送料230円！出品多数】ドラゴンボール3 悟空伝 DRAGON BALL 3 ファミコン FC ソフト り36ハ 動作確認済み",
-   "price": 280,
-   "buyNow": 280,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798027262,
-   "shipping": 230,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/s1153061344",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-003"
-    }
-   ]
-  },
-  {
    "id": "yahoo:t1142336885",
    "site": "yahoo",
    "title": "FC ファミコン ドラゴンボール Z 3 烈戦人造人間 DRAGON BALL Z Ⅲ",
@@ -2143,7 +2253,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027220,
+   "endTime": 1798113620,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1197865310",
@@ -2165,7 +2275,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027312,
+   "endTime": 1798113713,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1199614201",
@@ -2187,7 +2297,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798032993,
+   "endTime": 1798119393,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1245897066",
@@ -2209,7 +2319,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027206,
+   "endTime": 1798113606,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1166197186",
@@ -2253,7 +2363,7 @@
    "buyNow": 280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027291,
+   "endTime": 1798113692,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1192343177",
@@ -2297,7 +2407,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029061,
+   "endTime": 1798115461,
    "shipping": 830,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1162579250",
@@ -2341,7 +2451,7 @@
    "buyNow": 790,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798029831,
+   "endTime": 1798375431,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1251517861",
@@ -2459,28 +2569,6 @@
    ]
   },
   {
-   "id": "yahoo:q1229072796",
-   "site": "yahoo",
-   "title": "【限定即決】ドラゴンボール3 悟空伝 株式会社バンダイ FC.89 ファミコン レア レトロ",
-   "price": 299,
-   "buyNow": 299,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798024989,
-   "shipping": 240,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/q1229072796",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-003"
-    }
-   ]
-  },
-  {
    "id": "yahoo:f1253334425",
    "site": "yahoo",
    "title": "[1円スタート] Nintendo Super Famicom スーパーファミコン ソフト ドラゴンボールZ 超武闘伝3 (コンデンサ交換済) [S4508]",
@@ -2547,6 +2635,28 @@
    ]
   },
   {
+   "id": "yahoo:k1123413064",
+   "site": "yahoo",
+   "title": "ファミコン ドラゴンボール 神龍の謎",
+   "price": 300,
+   "buyNow": 300,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798292391,
+   "shipping": 230,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1123413064",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-001"
+    }
+   ]
+  },
+  {
    "id": "yahoo:n1189916970",
    "site": "yahoo",
    "title": "[ゲ A:99*] ドラゴンボール 神龍の謎 ソフトのみ バンダイ ファミコン FC",
@@ -2587,28 +2697,6 @@
    "matches": [
     {
      "id": "SFC-002"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:q1169541638",
-   "site": "yahoo",
-   "title": "FC ドラゴンボール 神龍の謎 ファミコン",
-   "price": 300,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798196620,
-   "shipping": 240,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/q1169541638",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-001"
     }
    ]
   },
@@ -2833,17 +2921,17 @@
    ]
   },
   {
-   "id": "yahoo:z753263504",
+   "id": "yahoo:z754696992",
    "site": "yahoo_flea",
    "title": "SFC ドラゴンボールZ 超武闘伝3",
    "price": 300,
    "buyNow": 300,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1829379626,
+   "endTime": 1829568514,
    "shipping": 0,
    "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z753263504",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z754696992",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
@@ -2899,6 +2987,28 @@
    ]
   },
   {
+   "id": "yahoo:z587343978",
+   "site": "yahoo_flea",
+   "title": "ファミコン ソフト ドラゴンボール 神龍の謎 ドラゴンボール神龍の謎 ファミコンソフト FC 即買",
+   "price": 320,
+   "buyNow": 320,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1829583910,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z587343978",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-001"
+    }
+   ]
+  },
+  {
    "id": "bookoff:used:0015068194",
    "site": "bookoff",
    "title": "ファミコン神拳奥義大全書 ドラゴンボール(巻の三) ジャンプC",
@@ -2925,28 +3035,6 @@
    "matches": [
     {
      "id": "GUIDE-003"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:1154369480",
-   "site": "yahoo",
-   "title": "ファミコン ドラゴンボールZⅡ〜激神フリーザ〜",
-   "price": 330,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798024687,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/1154369480",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-005"
     }
    ]
   },
@@ -2980,7 +3068,7 @@
    "buyNow": 333,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027481,
+   "endTime": 1798632281,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1209134759",
@@ -3039,28 +3127,6 @@
    ]
   },
   {
-   "id": "yahoo:w1257099804",
-   "site": "yahoo",
-   "title": "[人気] ドラゴンボールカプセル 孫悟空(大猿) 彩色版 この世はでっかい宝島 ドラゴンボールクロニクル編 Z649 | フィギュア Q mP245a",
-   "price": 341,
-   "buyNow": null,
-   "bids": 5,
-   "format": "auction",
-   "endTime": 1798034194,
-   "shipping": 755,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/w1257099804",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-004-03"
-    }
-   ]
-  },
-  {
    "id": "yahoo:c1252797238",
    "site": "yahoo",
    "title": "SFC スーパーファミコン ドラゴンボールZ 超悟空伝 突激編 ソフトのみ 起動確認済",
@@ -3068,7 +3134,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027246,
+   "endTime": 1798201807,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1252797238",
@@ -3156,7 +3222,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798035248,
+   "endTime": 1798121649,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1245389609",
@@ -3200,7 +3266,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028837,
+   "endTime": 1798115237,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1248341468",
@@ -3211,28 +3277,6 @@
    "matches": [
     {
      "id": "FC-004"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:p1257277857",
-   "site": "yahoo",
-   "title": "即決 SFC ドラゴンボールZ 超悟空伝 突激編 セーブデータ有 同梱可 クリーニング済",
-   "price": 350,
-   "buyNow": 350,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798205634,
-   "shipping": 240,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/p1257277857",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-005"
     }
    ]
   },
@@ -3266,7 +3310,7 @@
    "buyNow": 350,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798012008,
+   "endTime": 1798271208,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1254650148",
@@ -3332,7 +3376,7 @@
    "buyNow": 380,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798032822,
+   "endTime": 1798119222,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/b1255019193",
@@ -3354,7 +3398,7 @@
    "buyNow": 380,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798032762,
+   "endTime": 1798119163,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1255910224",
@@ -3420,7 +3464,7 @@
    "buyNow": 380,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798032965,
+   "endTime": 1798119366,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1253338421",
@@ -3442,7 +3486,7 @@
    "buyNow": 380,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798032853,
+   "endTime": 1798119253,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1255454376",
@@ -3486,7 +3530,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031554,
+   "endTime": 1798204354,
    "shipping": 970,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1183025660",
@@ -3533,7 +3577,7 @@
    "buyNow": 990,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798030786,
+   "endTime": 1798203586,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1204922795",
@@ -3555,7 +3599,7 @@
    "buyNow": 690,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798027551,
+   "endTime": 1798200352,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1251421730",
@@ -3577,7 +3621,7 @@
    "buyNow": 590,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798030555,
+   "endTime": 1798203355,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/m1251428765",
@@ -3599,7 +3643,7 @@
    "buyNow": 790,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798030728,
+   "endTime": 1798203529,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1196642281",
@@ -3621,7 +3665,7 @@
    "buyNow": 590,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798030758,
+   "endTime": 1798203558,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1196808862",
@@ -3632,6 +3676,28 @@
    "matches": [
     {
      "id": "FC-001"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:z749856502",
+   "site": "yahoo_flea",
+   "title": "スーパーファミコン ドラゴンボールZ 超武闘伝 ソフトのみ SHVC-Z2 動作確認済",
+   "price": 390,
+   "buyNow": 390,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1829036478,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z749856502",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-002"
     }
    ]
   },
@@ -3647,6 +3713,50 @@
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/z729774356",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-001"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:z754393542",
+   "site": "yahoo_flea",
+   "title": "ファミコンソフト ドラゴンボールZ 強襲! サイヤ人 BANDAI",
+   "price": 399,
+   "buyNow": 399,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1829537626,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z754393542",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-004"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:b1178705701",
+   "site": "yahoo",
+   "title": "ファミコン カセット ソフト ドラゴンボール 神龍の謎 DRAGON BALL FC",
+   "price": 400,
+   "buyNow": 400,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798088126,
+   "shipping": 250,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1178705701",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
@@ -3731,7 +3841,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031093,
+   "endTime": 1798120522,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1242807572",
@@ -3753,7 +3863,7 @@
    "buyNow": 400,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798038886,
+   "endTime": 1798643686,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l700688548",
@@ -3775,7 +3885,7 @@
    "buyNow": 400,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1797992894,
+   "endTime": 1798597695,
    "shipping": 250,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/m1226591598",
@@ -3819,7 +3929,7 @@
    "buyNow": 400,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798049139,
+   "endTime": 1798653939,
    "shipping": 250,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1223023221",
@@ -3841,7 +3951,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029906,
+   "endTime": 1798634706,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1000242666",
@@ -4061,7 +4171,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798014352,
+   "endTime": 1798100752,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1247290302",
@@ -4109,6 +4219,28 @@
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1256986238",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-005"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:k1253780214",
+   "site": "yahoo",
+   "title": "SFC スーパーファミコン ドラゴンボールZ 超悟空伝 突激編 ソフトのみ 起動確認済",
+   "price": 415,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798205369,
+   "shipping": 360,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1253780214",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
@@ -4171,7 +4303,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031234,
+   "endTime": 1798200204,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1256326697",
@@ -4237,7 +4369,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028075,
+   "endTime": 1798114475,
    "shipping": 830,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1237552875",
@@ -4285,28 +4417,6 @@
    "matches": [
     {
      "id": "BOOK-003"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:b1139847324",
-   "site": "yahoo",
-   "title": "スーパーファミコン ドラゴンボールZ〜超武闘伝2〜",
-   "price": 440,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798456617,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/b1139847324",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-003"
     }
    ]
   },
@@ -4421,28 +4531,6 @@
    ]
   },
   {
-   "id": "yahoo:u1133020525",
-   "site": "yahoo",
-   "title": "ファミコン ドラゴンボールZ〜強襲！サイヤ人〜",
-   "price": 440,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798024758,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/u1133020525",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-004"
-    }
-   ]
-  },
-  {
    "id": "yahoo:w1165481251",
    "site": "yahoo",
    "title": "ファミコン ドラゴンボールZⅡ〜激神フリーザ!!〜",
@@ -4483,28 +4571,6 @@
    "matches": [
     {
      "id": "FC-005"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:z337350454",
-   "site": "yahoo_flea",
-   "title": "スーパーファミコン ドラゴンボールZ 超武闘伝3 ソフトのみ",
-   "price": 450,
-   "buyNow": 450,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1814521760,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z337350454",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-004"
     }
    ]
   },
@@ -4575,6 +4641,28 @@
    ]
   },
   {
+   "id": "yahoo:z749864012",
+   "site": "yahoo_flea",
+   "title": "スーパーファミコン ドラゴンボールZ 超武闘伝 ソフトのみ SHVC-Z2 動作確認済",
+   "price": 450,
+   "buyNow": 450,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1829037028,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z749864012",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-002"
+    }
+   ]
+  },
+  {
    "id": "yahoo:z752564680",
    "site": "yahoo_flea",
    "title": "[USED] ドラゴンボール 神龍の謎",
@@ -4626,7 +4714,7 @@
    "buyNow": 459,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798007529,
+   "endTime": 1798653665,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1212913302",
@@ -4648,7 +4736,7 @@
    "buyNow": 680,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798032903,
+   "endTime": 1798119303,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1202387308",
@@ -4769,6 +4857,28 @@
    "matches": [
     {
      "id": "FC-001"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:t1144719465",
+   "site": "yahoo",
+   "title": "送料無料 ドラゴンボール3 悟空伝 1989年 当時物 ファミリーコンピュータ用ソフト ファミコン BANDAI 中古",
+   "price": 480,
+   "buyNow": 480,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798196719,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1144719465",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-003"
     }
    ]
   },
@@ -4949,6 +5059,28 @@
    ]
   },
   {
+   "id": "yahoo:s1253455814",
+   "site": "yahoo",
+   "title": "スーパーファミコン ドラゴンボールZ 超サイヤ伝説 ソフトのみ",
+   "price": 490,
+   "buyNow": 500,
+   "bids": 0,
+   "format": "auction_buynow",
+   "endTime": 1798679800,
+   "shipping": 180,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1253455814",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-001"
+    }
+   ]
+  },
+  {
    "id": "yahoo:z746499808",
    "site": "yahoo_flea",
    "title": "スーパーファミコン ドラゴンボールZ 超武闘伝2 ソフトのみ SFC",
@@ -5023,28 +5155,6 @@
    ]
   },
   {
-   "id": "yahoo:1243664085",
-   "site": "yahoo",
-   "title": "ドラカプ 宇宙一の戦い!! フリーザ編 フリーザVSバーダック ドラゴンボール フィギュア dragonball",
-   "price": 500,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798032692,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/1243664085",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-020-02"
-    }
-   ]
-  },
-  {
    "id": "yahoo:b1177984500",
    "site": "yahoo",
    "title": "ファミコンソフト ドラゴンボールZ 強襲 サイヤ人",
@@ -5085,6 +5195,28 @@
    "matches": [
     {
      "id": "SFC-001"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:c1215574334",
+   "site": "yahoo",
+   "title": "ドラゴンボールZ 強襲サイヤ人 FC ファミコンソフト カセット ファミリーコンピュータ レトロゲーム ソフト [kxq",
+   "price": 500,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798107820,
+   "shipping": 230,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1215574334",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-004"
     }
    ]
   },
@@ -5199,6 +5331,28 @@
    ]
   },
   {
+   "id": "yahoo:j1253786053",
+   "site": "yahoo",
+   "title": "SFC スーパーファミコン ドラゴンボールZ 超サイヤ伝説 ソフトのみ 起動確認済",
+   "price": 500,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798207050,
+   "shipping": 360,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1253786053",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-001"
+    }
+   ]
+  },
+  {
    "id": "yahoo:k1230943166",
    "site": "yahoo",
    "title": "【ソフトのみ】 ドラゴンボール 神龍の謎 FC ファミコン コ",
@@ -5206,7 +5360,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033422,
+   "endTime": 1798119822,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1230943166",
@@ -5272,7 +5426,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031742,
+   "endTime": 1798118142,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1230940335",
@@ -5331,6 +5485,28 @@
    ]
   },
   {
+   "id": "yahoo:t1244147321",
+   "site": "yahoo",
+   "title": "令は568な-3 スーパーファミコンソフト ★２本 ドラゴンボールZ 超サイヤ伝説 ドラゴンクエストⅤ 天空の花嫁 動作未確認 ※汚れ",
+   "price": 500,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798112098,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1244147321",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-001"
+    }
+   ]
+  },
+  {
    "id": "yahoo:t1256573307",
    "site": "yahoo",
    "title": "SFC スーパーファミコン ドラゴンボールZ 超サイヤ伝説 ソフトのみ 起動確認済",
@@ -5338,7 +5514,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030824,
+   "endTime": 1798203625,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1256573307",
@@ -5375,6 +5551,50 @@
    ]
   },
   {
+   "id": "yahoo:w1241954440",
+   "site": "yahoo",
+   "title": "中古FC■「ドラゴンボール３ 悟空伝」",
+   "price": 500,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798635445,
+   "shipping": 240,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1241954440",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-003"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:x1225081840",
+   "site": "yahoo",
+   "title": "ファミリーコンピューター ソフト バンダイ ドラゴンボール 3 悟空伝 ファミコン 箱なし 取説なし 動作未確認 当時物 昭和レトロ",
+   "price": 500,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798197720,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1225081840",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-003"
+    }
+   ]
+  },
+  {
    "id": "yahoo:x1256572856",
    "site": "yahoo",
    "title": "SFC スーパーファミコン ドラゴンボールZ 超サイヤ伝説 ソフトのみ 起動確認済",
@@ -5382,7 +5602,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031807,
+   "endTime": 1798204607,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1256572856",
@@ -5735,7 +5955,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033980,
+   "endTime": 1798206781,
    "shipping": 180,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/b1246527388",
@@ -5779,7 +5999,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031470,
+   "endTime": 1798293141,
    "shipping": 340,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1245204153",
@@ -5801,7 +6021,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033385,
+   "endTime": 1798206185,
    "shipping": 180,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1246532348",
@@ -5933,7 +6153,7 @@
    "buyNow": 790,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798032909,
+   "endTime": 1798119309,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1202377708",
@@ -6036,24 +6256,46 @@
    ]
   },
   {
-   "id": "yahoo:m1195529410",
-   "site": "yahoo",
-   "title": "[起動確認済] 送料無料 スーパーファミコン ドラゴンボールZ 超サイヤ伝説 【S0800】",
+   "id": "yahoo:z565334106",
+   "site": "yahoo_flea",
+   "title": "ファミコンソフト ドラゴンボール 神龍の謎 BANDAI",
    "price": 599,
-   "buyNow": 900,
+   "buyNow": 599,
    "bids": 0,
-   "format": "auction_buynow",
-   "endTime": 1798377581,
+   "format": "fixed",
+   "endTime": 1803552520,
    "shipping": 0,
    "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/m1195529410",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z565334106",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
    },
    "matches": [
     {
-     "id": "SFC-001"
+     "id": "FC-001"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:j1257429569",
+   "site": "yahoo",
+   "title": "SFC スーパーファミコン ドラゴンボールZ 超武闘伝3 説明書付 バンダイ BANDAI レトロゲーム",
+   "price": 600,
+   "buyNow": 600,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798113874,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1257429569",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-004"
     }
    ]
   },
@@ -6087,7 +6329,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029306,
+   "endTime": 1798289586,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/q1255820389",
@@ -6098,28 +6340,6 @@
    "matches": [
     {
      "id": "GUIDE-013"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:t1244147321",
-   "site": "yahoo",
-   "title": "令は568な-3 スーパーファミコンソフト ★２本 ドラゴンボールZ 超サイヤ伝説 ドラゴンクエストⅤ 天空の花嫁 動作未確認 ※汚れ",
-   "price": 600,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798023964,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/t1244147321",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-001"
     }
    ]
   },
@@ -6278,6 +6498,28 @@
    ]
   },
   {
+   "id": "yahoo:c1242954335",
+   "site": "yahoo",
+   "title": "ドラゴンボールZ◇超武闘伝2◇Vジャンプブックス◇ゲームシリーズ◇スーパーファミコン◇1994年1月25日初版発行◇攻略本",
+   "price": 654,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798464355,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1242954335",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "GUIDE-010"
+    }
+   ]
+  },
+  {
    "id": "yahoo:n1257246798",
    "site": "yahoo",
    "title": "ドラゴンボールZ超悟空伝 覚醒編 スーパーファミコン SFC スーファミ",
@@ -6428,28 +6670,6 @@
    "matches": [
     {
      "id": "FC-002"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:c1242954335",
-   "site": "yahoo",
-   "title": "ドラゴンボールZ◇超武闘伝2◇Vジャンプブックス◇ゲームシリーズ◇スーパーファミコン◇1994年1月25日初版発行◇攻略本",
-   "price": 689,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798032355,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/c1242954335",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "GUIDE-010"
     }
    ]
   },
@@ -6637,7 +6857,7 @@
    "buyNow": 700,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798039598,
+   "endTime": 1798645390,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1246250701",
@@ -6784,28 +7004,6 @@
    ]
   },
   {
-   "id": "yahoo:p1256804747",
-   "site": "yahoo",
-   "title": "【FC・ファミコン】 ドラゴンボール 神龍の謎 DRAGON BALL",
-   "price": 710,
-   "buyNow": null,
-   "bids": 14,
-   "format": "auction",
-   "endTime": 1798112276,
-   "shipping": 230,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/p1256804747",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-001"
-    }
-   ]
-  },
-  {
    "id": "yahoo:s1256954796",
    "site": "yahoo",
    "title": "ＦＣ・ドラゴンボール 神龍の謎（送料無料！）",
@@ -6850,20 +7048,20 @@
    ]
   },
   {
-   "id": "yahoo:j1184017947",
+   "id": "yahoo:e1257409670",
    "site": "yahoo",
-   "title": "[管00]【送料無料】ゲームソフト FC ドラゴンボールZ 強襲! サイヤ人 (箱説なし) ファミコン ファミリーコンピューター 任天堂 鳥山明",
-   "price": 729,
-   "buyNow": 729,
+   "title": "【箱付き】ドラゴンボールZ 強襲！サイヤ人 ファミコン FC",
+   "price": 726,
+   "buyNow": null,
    "bids": 0,
-   "format": "fixed",
-   "endTime": 1798004361,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/j1184017947",
+   "format": "auction",
+   "endTime": 1798463028,
+   "shipping": 330,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1257409670",
    "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
+    "key": "boxed",
+    "label": "箱付き"
    },
    "matches": [
     {
@@ -6879,7 +7077,7 @@
    "buyNow": 729,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798004360,
+   "endTime": 1798608363,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1184022426",
@@ -6894,24 +7092,24 @@
    ]
   },
   {
-   "id": "yahoo:m1184012386",
+   "id": "yahoo:p1242229829",
    "site": "yahoo",
-   "title": "[管00]【送料無料】ゲームソフト FC ドラゴンボール 神龍の謎 (箱説なし) ファミコン ファミリーコンピューター 任天堂 鳥山明",
+   "title": "[管00]【送料無料】ゲームソフト FC ドラゴンボール3 悟空伝 (箱説なし) ファミコン ファミリーコンピューター 任天堂 鳥山明 FC",
    "price": 729,
    "buyNow": 729,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798004363,
+   "endTime": 1798089066,
    "shipping": 0,
    "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/m1184012386",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1242229829",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
    },
    "matches": [
     {
-     "id": "FC-001"
+     "id": "FC-003"
     }
    ]
   },
@@ -6927,6 +7125,28 @@
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1254335040",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-001"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:p1256804747",
+   "site": "yahoo",
+   "title": "【FC・ファミコン】 ドラゴンボール 神龍の謎 DRAGON BALL",
+   "price": 730,
+   "buyNow": null,
+   "bids": 15,
+   "format": "auction",
+   "endTime": 1798112276,
+   "shipping": 230,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1256804747",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
@@ -6956,6 +7176,28 @@
    "matches": [
     {
      "id": "FC-004"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:g1257365369",
+   "site": "yahoo",
+   "title": "★ファミコン★カセットのみ【ドラゴンボール2 大魔王復活】★",
+   "price": 748,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798206508,
+   "shipping": 450,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/g1257365369",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-002"
     }
    ]
   },
@@ -7114,6 +7356,28 @@
    ]
   },
   {
+   "id": "yahoo:z571633732",
+   "site": "yahoo_flea",
+   "title": "超人気漫画の格闘アクション「ドラゴンボールZ 超武闘伝３」 鳥山明 SFC スーパーファミコン",
+   "price": 780,
+   "buyNow": 780,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1828105559,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z571633732",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-004"
+    }
+   ]
+  },
+  {
    "id": "yahoo:f1256863586",
    "site": "yahoo",
    "title": "ソフトのみ 【※箱説なし※】ドラゴンボールZ 超サイヤ伝説",
@@ -7121,7 +7385,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031893,
+   "endTime": 1798205201,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1256863586",
@@ -7143,7 +7407,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798000801,
+   "endTime": 1798109686,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/b1196627713",
@@ -7165,7 +7429,7 @@
    "buyNow": 800,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798013920,
+   "endTime": 1798618720,
    "shipping": 250,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/b1232220634",
@@ -7176,28 +7440,6 @@
    "matches": [
     {
      "id": "FC-005"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:b1236094848",
-   "site": "yahoo",
-   "title": "01401 【中古品】動作確認済み FC ドラゴンボールZ3 烈戦人造人間 ファミコン ソフトのみ カセット DBZ3 バンダイ レトロゲーム BANDAI",
-   "price": 800,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798027491,
-   "shipping": 230,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/b1236094848",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-006"
     }
    ]
   },
@@ -7253,7 +7495,7 @@
    "buyNow": 800,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798012020,
+   "endTime": 1798271220,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1249475683",
@@ -7444,28 +7686,6 @@
    ]
   },
   {
-   "id": "yahoo:k1241455865",
-   "site": "yahoo",
-   "title": "【※箱説なし※】ドラゴンボール 大魔王復活",
-   "price": 810,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798033392,
-   "shipping": 360,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/k1241455865",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-002"
-    }
-   ]
-  },
-  {
    "id": "yahoo:z688732136",
    "site": "yahoo_flea",
    "title": "【初版】Vジャンプブックス ドラゴンボールZ 超武闘伝3 攻略本 スーパーファミコン",
@@ -7517,7 +7737,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034009,
+   "endTime": 1798206810,
    "shipping": 250,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1243401062",
@@ -7583,7 +7803,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798067058,
+   "endTime": 1798153458,
    "shipping": 360,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1238839094",
@@ -7605,7 +7825,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029138,
+   "endTime": 1798201939,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1243955962",
@@ -7781,7 +8001,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029703,
+   "endTime": 1798116103,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1200816928",
@@ -7792,28 +8012,6 @@
    "matches": [
     {
      "id": "GUIDE-013"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:l1237887203",
-   "site": "yahoo",
-   "title": "ドラゴンボール 神龍の謎 説明書 同梱可能★即売★多数出品中",
-   "price": 980,
-   "buyNow": 1000,
-   "bids": 0,
-   "format": "auction_buynow",
-   "endTime": 1797991908,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/l1237887203",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-001"
     }
    ]
   },
@@ -7958,7 +8156,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034280,
+   "endTime": 1798204253,
    "shipping": 220,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1241086179",
@@ -7980,7 +8178,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037081,
+   "endTime": 1798382681,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1246042735",
@@ -8013,6 +8211,28 @@
    "matches": [
     {
      "id": "SFC-005"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:c1257415011",
+   "site": "yahoo",
+   "title": "ファミコン ソフト その4 ドラゴンボール 大魔王復活 バンダイ FC カセット ゲームソフト レトロ 動作保証 箱付 美品",
+   "price": 1000,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798376507,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1257415011",
+   "grade": {
+    "key": "boxed",
+    "label": "箱付き"
+   },
+   "matches": [
+    {
+     "id": "FC-002"
     }
    ]
   },
@@ -8115,7 +8335,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034065,
+   "endTime": 1798293265,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1256644612",
@@ -8130,28 +8350,6 @@
    ]
   },
   {
-   "id": "yahoo:k1197556584",
-   "site": "yahoo",
-   "title": "☆即決 SFC 機動戦士Zガンダム ドラゴンボールＺ 超武闘伝 レターパックライト SFC 5本まで N64 6本まで同梱可☆",
-   "price": 1000,
-   "buyNow": 1000,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798037348,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/k1197556584",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-002"
-    }
-   ]
-  },
-  {
    "id": "yahoo:k1230452730",
    "site": "yahoo",
    "title": "5128【動作OK】 ドラゴンボールZ ハイパーディメンション DRAGONBALLZ 鳥山明 スーパーファミコン SFC カセット ゲーム 箱説ナシ 裸ソフト",
@@ -8159,7 +8357,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798035210,
+   "endTime": 1798122443,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1230452730",
@@ -8174,28 +8372,6 @@
    ]
   },
   {
-   "id": "yahoo:k1238145790",
-   "site": "yahoo",
-   "title": "ドラゴンボールカプセル・ネオ 激闘・Z戦士総集編 タイムマシンラボ ボーナスパーツ ドラカプ Dragon Ball Capsule bonus parts",
-   "price": 1000,
-   "buyNow": 1000,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798033914,
-   "shipping": 140,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/k1238145790",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-019-08"
-    }
-   ]
-  },
-  {
    "id": "yahoo:l1227774365",
    "site": "yahoo",
    "title": "520【動作OK】 ドラゴンボールZ外伝 サイヤ人絶滅計画 BANDAI DRAGONBALLZ ファミコン FC カセット ゲーム 箱説ナシ 裸ソフト",
@@ -8203,7 +8379,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034993,
+   "endTime": 1798122226,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1227774365",
@@ -8291,7 +8467,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030708,
+   "endTime": 1798117108,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/p1247849421",
@@ -8328,28 +8504,6 @@
    ]
   },
   {
-   "id": "yahoo:t1236815528",
-   "site": "yahoo",
-   "title": "ドラゴンボールZ ドラカプ 戦慄の戦い セル編 悟飯VSセル(完全体) ドラゴンボールカプセル Dragon Ball Capsule Gohan VS Cell 2004",
-   "price": 1000,
-   "buyNow": 1000,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798033973,
-   "shipping": 290,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/t1236815528",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-021-07"
-    }
-   ]
-  },
-  {
    "id": "yahoo:v722767133",
    "site": "yahoo",
    "title": "孫悟飯ＶＳセル ドラゴンボール カプセル 戦慄の戦い!! セル編 フィギュア",
@@ -8368,6 +8522,28 @@
    "matches": [
     {
      "id": "DBC-021-07"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:x1246287098",
+   "site": "yahoo",
+   "title": "ファミコン ドラゴンボール 神龍の謎 （K3-2-2）",
+   "price": 1000,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798132503,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1246287098",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-001"
     }
    ]
   },
@@ -8511,7 +8687,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027906,
+   "endTime": 1798287107,
    "shipping": 240,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1250746344",
@@ -8522,6 +8698,50 @@
    "matches": [
     {
      "id": "FC-004"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:k1241455865",
+   "site": "yahoo",
+   "title": "【※箱説なし※】ドラゴンボール 大魔王復活",
+   "price": 1010,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798204302,
+   "shipping": 360,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1241455865",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-002"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:x1255450891",
+   "site": "yahoo",
+   "title": "箱付き ドラゴンボールＺ 超武闘伝ゲームSFC ソフト スーパーファミコン / 60 (SGKy031183)",
+   "price": 1013,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798463821,
+   "shipping": 840,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1255450891",
+   "grade": {
+    "key": "boxed",
+    "label": "箱付き"
+   },
+   "matches": [
+    {
+     "id": "SFC-002"
     }
    ]
   },
@@ -8665,7 +8885,7 @@
    "buyNow": 1100,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798028449,
+   "endTime": 1798114849,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/m1246753889",
@@ -8731,7 +8951,7 @@
    "buyNow": 1100,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798036044,
+   "endTime": 1798556341,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1237242923",
@@ -8807,6 +9027,9 @@
    },
    "matches": [
     {
+     "id": "DBC-006-03"
+    },
+    {
      "id": "DBC-022-07"
     }
    ]
@@ -8874,6 +9097,50 @@
    "matches": [
     {
      "id": "FC-004"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:h1257466706",
+   "site": "yahoo",
+   "title": "ドラゴンボールZ 超武闘伝SFC スーパーファミコン 動作確認済・端子清掃済[SFC6320_2447]",
+   "price": 1130,
+   "buyNow": 1130,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798678927,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1257466706",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-002"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:l1253860441",
+   "site": "yahoo",
+   "title": "ドラゴンボールZ 超武闘伝SFC スーパーファミコン 動作確認済・端子清掃済[SFC6320_277]",
+   "price": 1130,
+   "buyNow": 1130,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798124891,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1253860441",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-002"
     }
    ]
   },
@@ -8973,7 +9240,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029166,
+   "endTime": 1798201966,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1244387374",
@@ -9105,7 +9372,7 @@
    "buyNow": 1200,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798037397,
+   "endTime": 1798382997,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1231213646",
@@ -9150,7 +9417,7 @@
    "bids": 0,
    "format": "fixed",
    "endTime": 1798093198,
-   "shipping": 390,
+   "shipping": 650,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1245752214",
    "grade": {
@@ -9340,7 +9607,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032295,
+   "endTime": 1798205095,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1233995726",
@@ -9399,24 +9666,24 @@
    ]
   },
   {
-   "id": "yahoo:x1255450891",
+   "id": "yahoo:x1251708101",
    "site": "yahoo",
-   "title": "箱付き ドラゴンボールＺ 超武闘伝ゲームSFC ソフト スーパーファミコン / 60 (SGKy031183)",
-   "price": 1267,
+   "title": "ドラゴンボールZ外伝 サイヤ人絶滅計画 FC 外箱 内箱 【ソフト 説明書なし】 A291",
+   "price": 1236,
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031821,
-   "shipping": 840,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/x1255450891",
+   "endTime": 1798118023,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1251708101",
    "grade": {
     "key": "boxed",
     "label": "箱付き"
    },
    "matches": [
     {
-     "id": "SFC-002"
+     "id": "FC-007"
     }
    ]
   },
@@ -9465,6 +9732,28 @@
    ]
   },
   {
+   "id": "yahoo:p1163460891",
+   "site": "yahoo",
+   "title": "ドラカプ ドラゴンボールZ 宇宙一の戦い！！ フリーザ 編 フリーザVS悟空ドラゴンボールカプセル フィギュア メガハウス レア 希少",
+   "price": 1280,
+   "buyNow": 1280,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798114329,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1163460891",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-020-05"
+    }
+   ]
+  },
+  {
    "id": "yahoo:t1163455147",
    "site": "yahoo",
    "title": "ドラカプ ドラゴンボールZ 宇宙一の戦い！！ フリーザ 編 超サイヤ人悟空VSフリーザドラゴンボールカプセル フィギュア メガハウス 希少",
@@ -9472,7 +9761,7 @@
    "buyNow": 1280,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798030097,
+   "endTime": 1798116497,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1163455147",
@@ -9531,28 +9820,6 @@
    ]
   },
   {
-   "id": "yahoo:x1251708101",
-   "site": "yahoo",
-   "title": "ドラゴンボールZ外伝 サイヤ人絶滅計画 FC 外箱 内箱 【ソフト 説明書なし】 A291",
-   "price": 1302,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798031623,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/x1251708101",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "FC-007"
-    }
-   ]
-  },
-  {
    "id": "yahoo:b1225553623",
    "site": "yahoo",
    "title": "▽534543 【動作確認済】SFC スーパーファミコン ドラゴンボールZ 超武闘伝3",
@@ -9575,24 +9842,24 @@
    ]
   },
   {
-   "id": "yahoo:h1256618242",
+   "id": "yahoo:q1257383001",
    "site": "yahoo",
-   "title": "ドラゴンボールカプセルネオ 復活・脅威の魔人ブウ編 ジオラマフィギュア 修行の合間に 孫悟天＆トランクス T387-1-15",
+   "title": "レ■/Zこ1190 スーパーファミコン SFC // ドラゴンボールZ 超武闘伝3 // 箱、説明書、はがきあり // 読込OK 保証無",
    "price": 1320,
    "buyNow": null,
-   "bids": 1,
+   "bids": 0,
    "format": "auction",
-   "endTime": 1798117665,
-   "shipping": 1500,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/h1256618242",
+   "endTime": 1798636197,
+   "shipping": 600,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1257383001",
    "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
+    "key": "boxed",
+    "label": "箱付き"
    },
    "matches": [
     {
-     "id": "DBC-015-03"
+     "id": "SFC-004"
     }
    ]
   },
@@ -9604,7 +9871,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031160,
+   "endTime": 1798203960,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1227330979",
@@ -9670,7 +9937,7 @@
    "buyNow": 1380,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027135,
+   "endTime": 1829564767,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/z532980180",
@@ -9773,6 +10040,28 @@
    ]
   },
   {
+   "id": "yahoo:h1256618242",
+   "site": "yahoo",
+   "title": "ドラゴンボールカプセルネオ 復活・脅威の魔人ブウ編 ジオラマフィギュア 修行の合間に 孫悟天＆トランクス T387-1-15",
+   "price": 1420,
+   "buyNow": null,
+   "bids": 2,
+   "format": "auction",
+   "endTime": 1798117665,
+   "shipping": 1500,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1256618242",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-015-03"
+    }
+   ]
+  },
+  {
    "id": "yahoo:r1256633460",
    "site": "yahoo",
    "title": "ドラゴンボール カプセル ドラカプ 魔人ブウ ミスター・サタン 最終兵器始動 フィギュア 脅威の魔人 ブウ編 T387-1-14",
@@ -9846,7 +10135,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030321,
+   "endTime": 1798376868,
    "shipping": 700,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/q1254726341",
@@ -9927,6 +10216,28 @@
    ]
   },
   {
+   "id": "yahoo:e1252278300",
+   "site": "yahoo",
+   "title": "FC ファミコン ドラゴンボールZⅡ 激神フリーザ!! ソフト 箱説付 起動確認済",
+   "price": 1496,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798200049,
+   "shipping": 360,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1252278300",
+   "grade": {
+    "key": "boxed",
+    "label": "箱付き"
+   },
+   "matches": [
+    {
+     "id": "FC-005"
+    }
+   ]
+  },
+  {
    "id": "yahoo:b1232354761",
    "site": "yahoo",
    "title": "ドラゴンボールZ☆ドラゴンボールカプセル・ネオ（熱闘・天下一武道会編）【あの世一武道会】",
@@ -9956,7 +10267,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798035222,
+   "endTime": 1798122455,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1234321578",
@@ -9978,7 +10289,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798036405,
+   "endTime": 1798209205,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1196383350",
@@ -10066,7 +10377,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030278,
+   "endTime": 1798376883,
    "shipping": 700,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1254729528",
@@ -10132,7 +10443,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798018649,
+   "endTime": 1798277849,
    "shipping": 370,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1088710961",
@@ -10213,28 +10524,6 @@
    ]
   },
   {
-   "id": "yahoo:e1252278300",
-   "site": "yahoo",
-   "title": "FC ファミコン ドラゴンボールZⅡ 激神フリーザ!! ソフト 箱説付 起動確認済",
-   "price": 1526,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798027249,
-   "shipping": 360,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/e1252278300",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "FC-005"
-    }
-   ]
-  },
-  {
    "id": "yahoo:z603078920",
    "site": "yahoo_flea",
    "title": "ファミコン ドラゴンボール3 悟空伝 箱付き BANDAI",
@@ -10257,36 +10546,14 @@
    ]
   },
   {
-   "id": "yahoo:t1249011770",
-   "site": "yahoo",
-   "title": "ジャンク 【※箱説なし※】ドラゴンボールZ外伝 サイヤ人絶滅計画",
-   "price": 1554,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798034115,
-   "shipping": 790,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/t1249011770",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-007"
-    }
-   ]
-  },
-  {
    "id": "yahoo:p1254454204",
    "site": "yahoo",
    "title": "SFC スーパーファミコン ドラゴンボールZ ハイパーディメンション ソフトのみ 起動確認済",
-   "price": 1579,
+   "price": 1547,
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028617,
+   "endTime": 1798201418,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/p1254454204",
@@ -10301,6 +10568,28 @@
    ]
   },
   {
+   "id": "yahoo:t1249011770",
+   "site": "yahoo",
+   "title": "ジャンク 【※箱説なし※】ドラゴンボールZ外伝 サイヤ人絶滅計画",
+   "price": 1554,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798205214,
+   "shipping": 790,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1249011770",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-007"
+    }
+   ]
+  },
+  {
    "id": "yahoo:b1256505616",
    "site": "yahoo",
    "title": "ドラゴンボール３悟空伝【箱・説明書付き・動作確認済】４本まで同梱可 FC ファミコン",
@@ -10308,7 +10597,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031090,
+   "endTime": 1798377035,
    "shipping": 240,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/b1256505616",
@@ -10330,7 +10619,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030275,
+   "endTime": 1798376885,
    "shipping": 700,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1255014234",
@@ -10455,6 +10744,28 @@
    ]
   },
   {
+   "id": "yahoo:j1257367415",
+   "site": "yahoo",
+   "title": "★スーパーファミコン★カセットのみ★ドラゴンボールZ 超サイヤ伝説★ACT★",
+   "price": 1628,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798204379,
+   "shipping": 450,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1257367415",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-001"
+    }
+   ]
+  },
+  {
    "id": "bookoff:used:0000984699",
    "site": "bookoff",
    "title": "ドラゴンボールZ 超武闘伝",
@@ -10485,6 +10796,28 @@
    ]
   },
   {
+   "id": "yahoo:f1257367363",
+   "site": "yahoo",
+   "title": "ピッコロの自信 フリーザ ドラカプ 左足パーツ付 ドラゴンボールカプセル・ネオ 覚醒・怒れる超戦士 フリーザ編 メガハウス (店番：059111)",
+   "price": 1650,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798205082,
+   "shipping": 1100,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1257367363",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-018-07"
+    }
+   ]
+  },
+  {
    "id": "yahoo:j1253185535",
    "site": "yahoo",
    "title": "【※箱説なし※】ドラゴンボールZ 超悟空伝覚醒編",
@@ -10492,7 +10825,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030866,
+   "endTime": 1798205901,
    "shipping": 310,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1253185535",
@@ -10730,6 +11063,28 @@
    ]
   },
   {
+   "id": "yahoo:1257341637",
+   "site": "yahoo",
+   "title": "★ファミコン★カセットのみ【ドラゴンボールZ3 烈戦人造人間】A★",
+   "price": 1738,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798206465,
+   "shipping": 450,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1257341637",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-006"
+    }
+   ]
+  },
+  {
    "id": "yahoo:x1252171718",
    "site": "yahoo",
    "title": "SFC中古 ドラゴンボールZ(DRAGON BALL Z) 超悟空伝 覚醒編 【管理番号：10093】",
@@ -10737,7 +11092,7 @@
    "buyNow": 2000,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798029784,
+   "endTime": 1798116184,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1252171718",
@@ -10796,7 +11151,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031245,
+   "endTime": 1798204046,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1253429280",
@@ -10818,7 +11173,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034343,
+   "endTime": 1798207143,
    "shipping": 220,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1253188009",
@@ -10840,7 +11195,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032807,
+   "endTime": 1798205607,
    "shipping": 220,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1255571162",
@@ -10895,28 +11250,6 @@
    "matches": [
     {
      "id": "FC-007"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:s1257130493",
-   "site": "yahoo",
-   "title": "【箱付き】ドラゴンボールZ 超武闘伝3 スーパーファミコン SFC スーファミ",
-   "price": 1760,
-   "buyNow": null,
-   "bids": 1,
-   "format": "auction",
-   "endTime": 1798032532,
-   "shipping": 330,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/s1257130493",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "SFC-004"
     }
    ]
   },
@@ -11082,7 +11415,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030273,
+   "endTime": 1798376887,
    "shipping": 700,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/p1254216509",
@@ -11298,6 +11631,50 @@
    ]
   },
   {
+   "id": "yahoo:e1239157635",
+   "site": "yahoo",
+   "title": "【レトロゲーム】【FC】ファミコン ドラゴンボールZ3 烈戦人造人間 箱説明書付き Nintendo 任天堂 ニンテンドー 0709",
+   "price": 1881,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798376652,
+   "shipping": 650,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1239157635",
+   "grade": {
+    "key": "boxed",
+    "label": "箱付き"
+   },
+   "matches": [
+    {
+     "id": "FC-006"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:r1239158383",
+   "site": "yahoo",
+   "title": "【レトロゲーム】【読み込み確認済み】【FC】ファミコン ドラゴンボールZ強襲サイヤ人 箱説明書付き Nintendo 任天堂 ニンテンドー 0709",
+   "price": 1881,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798376635,
+   "shipping": 650,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1239158383",
+   "grade": {
+    "key": "boxed",
+    "label": "箱付き"
+   },
+   "matches": [
+    {
+     "id": "FC-004"
+    }
+   ]
+  },
+  {
    "id": "yahoo:l1250733884",
    "site": "yahoo",
    "title": "送料無料 即買 SFC ドラゴンボールZ 超武闘伝&超武闘伝2 メンテ済 箱付",
@@ -11328,7 +11705,7 @@
    "bids": 0,
    "format": "fixed",
    "endTime": 1798093421,
-   "shipping": 390,
+   "shipping": 650,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1245755197",
    "grade": {
@@ -11437,7 +11814,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031393,
+   "endTime": 1798204193,
    "shipping": 310,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1095244831",
@@ -11492,6 +11869,28 @@
    "matches": [
     {
      "id": "DBC-020-01"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:l1239002660",
+   "site": "yahoo",
+   "title": "【箱なし】フィギュア 孫悟空&孫悟天 ドラゴンボールカプセル 愛する者のための戦い!! 魔人ブウ編",
+   "price": 1980,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798205678,
+   "shipping": 600,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1239002660",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-022-02"
     }
    ]
   },
@@ -11562,50 +11961,6 @@
    ]
   },
   {
-   "id": "yahoo:e1239157635",
-   "site": "yahoo",
-   "title": "【レトロゲーム】【FC】ファミコン ドラゴンボールZ3 烈戦人造人間 箱説明書付き Nintendo 任天堂 ニンテンドー 0709",
-   "price": 1981,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798041312,
-   "shipping": 650,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/e1239157635",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "FC-006"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:r1239158383",
-   "site": "yahoo",
-   "title": "【レトロゲーム】【読み込み確認済み】【FC】ファミコン ドラゴンボールZ強襲サイヤ人 箱説明書付き Nintendo 任天堂 ニンテンドー 0709",
-   "price": 1981,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798039551,
-   "shipping": 650,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/r1239158383",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "FC-004"
-    }
-   ]
-  },
-  {
    "id": "yahoo:j1243530610",
    "site": "yahoo",
    "title": "当時物 ドラゴンボールZ 超サイヤ伝説 スーパーファミコン奥義大全書 / 攻略本 1992年発行 集英社 少年ジャンプ特別編集",
@@ -11613,7 +11968,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027985,
+   "endTime": 1798114541,
    "shipping": 430,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1243530610",
@@ -11767,7 +12122,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798010757,
+   "endTime": 1798097157,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1182276201",
@@ -11800,28 +12155,6 @@
    "matches": [
     {
      "id": "SFC-001"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:l1239002660",
-   "site": "yahoo",
-   "title": "【箱なし】フィギュア 孫悟空&孫悟天 ドラゴンボールカプセル 愛する者のための戦い!! 魔人ブウ編",
-   "price": 2000,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798032878,
-   "shipping": 600,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/l1239002660",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-022-02"
     }
    ]
   },
@@ -12059,7 +12392,7 @@
    "buyNow": 2000,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798010616,
+   "endTime": 1798097016,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v640138229",
@@ -12228,6 +12561,28 @@
    ]
   },
   {
+   "id": "yahoo:z754379328",
+   "site": "yahoo_flea",
+   "title": "メガハウス ドラゴンボールカプセル 激闘 宇宙一の強戦士 サイヤ人編 悟飯慟哭",
+   "price": 2000,
+   "buyNow": 2000,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1829535714,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z754379328",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-024-02"
+    }
+   ]
+  },
+  {
    "id": "yahoo:e1220072560",
    "site": "yahoo",
    "title": "ドラゴンボール3 悟空伝",
@@ -12294,6 +12649,50 @@
    ]
   },
   {
+   "id": "yahoo:z746950608",
+   "site": "yahoo_flea",
+   "title": "SFC ドラゴンボールZ 超悟空伝 突激編 スーパーファミコン 箱説付 ゲームソフト美品 動作確認 送料無料",
+   "price": 2080,
+   "buyNow": 2080,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1828707593,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z746950608",
+   "grade": {
+    "key": "boxed",
+    "label": "箱付き"
+   },
+   "matches": [
+    {
+     "id": "SFC-005"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:r1251903668",
+   "site": "yahoo",
+   "title": "91-24 ドラゴンボールZ III ドラゴンボールZ3 烈戦人造人間 ファミコン",
+   "price": 2092,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798117399,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1251903668",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-006"
+    }
+   ]
+  },
+  {
    "id": "yahoo:n1130578483",
    "site": "yahoo",
    "title": "ドラゴンボール カプセル ドラカプ フィギュア 戦慄の戦い !! セル編 天使 悟空 孫悟空 DRAGON BALL メガハウス ボーナスパーツ",
@@ -12316,28 +12715,6 @@
    ]
   },
   {
-   "id": "yahoo:z746950608",
-   "site": "yahoo_flea",
-   "title": "SFC ドラゴンボールZ 超悟空伝 突激編 スーパーファミコン 箱説付 ゲームソフト美品 動作確認 送料無料",
-   "price": 2180,
-   "buyNow": 2180,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1828707593,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z746950608",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "SFC-005"
-    }
-   ]
-  },
-  {
    "id": "yahoo:d1222650734",
    "site": "yahoo",
    "title": "中古C★ドラゴンボールZ 超サイヤ伝説★スーパーファミコンソフト",
@@ -12345,7 +12722,7 @@
    "buyNow": 2189,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798060574,
+   "endTime": 1798665374,
    "shipping": 0,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1222650734",
@@ -12492,7 +12869,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032718,
+   "endTime": 1798205518,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1206125516",
@@ -12514,7 +12891,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031339,
+   "endTime": 1798204140,
    "shipping": 220,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/p1233743062",
@@ -12536,7 +12913,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032445,
+   "endTime": 1798205245,
    "shipping": 970,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/q1140574589",
@@ -12558,7 +12935,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031626,
+   "endTime": 1798204426,
    "shipping": 310,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1074593197",
@@ -12624,7 +13001,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027934,
+   "endTime": 1798200734,
    "shipping": 350,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1250145788",
@@ -12646,7 +13023,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030873,
+   "endTime": 1798203673,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1252437183",
@@ -12683,28 +13060,6 @@
    ]
   },
   {
-   "id": "yahoo:r1251903668",
-   "site": "yahoo",
-   "title": "91-24 ドラゴンボールZ III ドラゴンボールZ3 烈戦人造人間 ファミコン",
-   "price": 2203,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798030999,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/r1251903668",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-006"
-    }
-   ]
-  },
-  {
    "id": "yahoo:f1244289816",
    "site": "yahoo",
    "title": "中古トレーディングフィギュア 悟空/怒り爆発(カラーver.) 「ドラゴンボールカプセル・ネオ 帰ってきたフリーザ編」",
@@ -12726,28 +13081,6 @@
     },
     {
      "id": "DBC-013-06"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:e1140245498",
-   "site": "yahoo",
-   "title": "ドラゴンボール3 悟空伝 ファミコン",
-   "price": 2222,
-   "buyNow": 2222,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798008666,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/e1140245498",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-003"
     }
    ]
   },
@@ -13023,7 +13356,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031832,
+   "endTime": 1798204632,
    "shipping": 790,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1212588204",
@@ -13104,6 +13437,31 @@
    ]
   },
   {
+   "id": "yahoo:1235415681",
+   "site": "yahoo",
+   "title": "スーパーサイヤ人ベジットVS魔人ブウ(純粋悪) 彩色Ver. ドラゴンボールカプセル 4 ～愛する者のための戦い!! 魔人ブウ編～",
+   "price": 2406,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798203983,
+   "shipping": 970,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1235415681",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-006-03"
+    },
+    {
+     "id": "DBC-022-07"
+    }
+   ]
+  },
+  {
    "id": "yahoo:1231163938",
    "site": "yahoo",
    "title": "スーパーファミコンソフト ドラゴンボールZ 超悟空伝 突激編 管理C43 (280)",
@@ -13111,7 +13469,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032453,
+   "endTime": 1798205254,
    "shipping": 230,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1231163938",
@@ -13170,53 +13528,6 @@
    ]
   },
   {
-   "id": "yahoo:1235415681",
-   "site": "yahoo",
-   "title": "スーパーサイヤ人ベジットVS魔人ブウ(純粋悪) 彩色Ver. ドラゴンボールカプセル 4 ～愛する者のための戦い!! 魔人ブウ編～",
-   "price": 2432,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798031182,
-   "shipping": 970,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/1235415681",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-006-03"
-    },
-    {
-     "id": "DBC-022-07"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:c1254859496",
-   "site": "yahoo",
-   "title": "【動作未確認】SFC ドラゴンボールZ HYPER DIMENSION 型番 SHVC-AZIJ-JPN スーパーファミコン ハイパーディメンション 中古現状品【JN53】K",
-   "price": 2440,
-   "buyNow": null,
-   "bids": 2,
-   "format": "auction",
-   "endTime": 1798027467,
-   "shipping": 600,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/c1254859496",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-007"
-    }
-   ]
-  },
-  {
    "id": "yahoo:b1184030358",
    "site": "yahoo",
    "title": "[管00]【送料無料】ゲームソフト SFC ドラゴンボールZ 超悟空伝 覚醒編 (箱説なし) スーパーファミコン 任天堂 鳥山明",
@@ -13246,7 +13557,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031040,
+   "endTime": 1798376710,
    "shipping": 800,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1252563082",
@@ -13323,28 +13634,6 @@
    "matches": [
     {
      "id": "FC-006"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:u1256478466",
-   "site": "yahoo",
-   "title": "ドラゴンボールカプセル ドラカプ ドラゴンボールメモリーズ編 はじまりは四星球 孫悟空&ブルマ フィギュア メガハウス 激安1円スタート",
-   "price": 2481,
-   "buyNow": null,
-   "bids": 14,
-   "format": "auction",
-   "endTime": 1798030374,
-   "shipping": 900,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/u1256478466",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-001-05"
     }
    ]
   },
@@ -13488,7 +13777,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029786,
+   "endTime": 1798375386,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x745151380",
@@ -13635,7 +13924,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032753,
+   "endTime": 1798205553,
    "shipping": 460,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/b1238257670",
@@ -13701,7 +13990,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032088,
+   "endTime": 1798204888,
    "shipping": 220,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1233736850",
@@ -13723,7 +14012,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031688,
+   "endTime": 1798204488,
    "shipping": 110,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1193740695",
@@ -13745,7 +14034,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033053,
+   "endTime": 1798205853,
    "shipping": 460,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1199655012",
@@ -13789,7 +14078,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031246,
+   "endTime": 1798204046,
    "shipping": 220,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1205038377",
@@ -13811,7 +14100,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031008,
+   "endTime": 1798203808,
    "shipping": 310,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1224985030",
@@ -13877,7 +14166,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034185,
+   "endTime": 1798206985,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1237066713",
@@ -13921,7 +14210,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030274,
+   "endTime": 1798376886,
    "shipping": 700,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1252226788",
@@ -14056,7 +14345,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029936,
+   "endTime": 1798289136,
    "shipping": 240,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/p1250753488",
@@ -14159,7 +14448,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033619,
+   "endTime": 1798206419,
    "shipping": 200,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1149881263",
@@ -14225,7 +14514,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032156,
+   "endTime": 1798204956,
    "shipping": 220,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1239438112",
@@ -14269,7 +14558,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031098,
+   "endTime": 1798203898,
    "shipping": 790,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1101385006",
@@ -14284,28 +14573,6 @@
    ]
   },
   {
-   "id": "yahoo:b1152545181",
-   "site": "yahoo",
-   "title": "ドラゴンボールZ 超武闘伝3",
-   "price": 2770,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798034279,
-   "shipping": 790,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/b1152545181",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-004"
-    }
-   ]
-  },
-  {
    "id": "yahoo:d1203439508",
    "site": "yahoo",
    "title": "説明書なし、汚れ焼けあり ドラゴンボールZ 超サイヤ伝説",
@@ -14313,7 +14580,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033341,
+   "endTime": 1798206142,
    "shipping": 600,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1203439508",
@@ -14335,7 +14602,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033320,
+   "endTime": 1798206120,
    "shipping": 970,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1248595617",
@@ -14357,7 +14624,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032750,
+   "endTime": 1798205550,
    "shipping": 600,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1205444022",
@@ -14470,7 +14737,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031417,
+   "endTime": 1798206799,
    "shipping": 970,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1235437258",
@@ -14481,6 +14748,28 @@
    "matches": [
     {
      "id": "DBC-027-02"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:q1160200003",
+   "site": "yahoo",
+   "title": "ドラカプ ドラゴンボールZ 激闘・宇宙一の強戦士 サイヤ人 編 悟飯慟哭フィギュア ドラゴンボールカプセル 彩色 悟飯",
+   "price": 2800,
+   "buyNow": 2800,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798114393,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1160200003",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-024-02"
     }
    ]
   },
@@ -14557,6 +14846,28 @@
    ]
   },
   {
+   "id": "yahoo:t1257362419",
+   "site": "yahoo",
+   "title": "★ファミコン★カセットのみ【ドラゴンボールZ外伝 サイヤ人絶滅計画】★",
+   "price": 2838,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798205926,
+   "shipping": 450,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1257362419",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-007"
+    }
+   ]
+  },
+  {
    "id": "yahoo:u1237015980",
    "site": "yahoo",
    "title": "中古スーパーファミコンソフト ドラゴンボールZ 超悟空伝 覚醒編 (箱説なし)",
@@ -14575,6 +14886,28 @@
    "matches": [
     {
      "id": "SFC-006"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:u1240610639",
+   "site": "yahoo",
+   "title": "J15-191 Vジャンプブックス ゲームシリーズ ドラゴンボールZ 超武闘伝 2 集英社",
+   "price": 2850,
+   "buyNow": 4000,
+   "bids": 0,
+   "format": "auction_buynow",
+   "endTime": 1798149314,
+   "shipping": 310,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1240610639",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "GUIDE-010"
     }
    ]
   },
@@ -14645,6 +14978,28 @@
    ]
   },
   {
+   "id": "yahoo:r1255863912",
+   "site": "yahoo",
+   "title": "期間限定セール スーパーファミコンソフト ドラゴンボールZ 超武闘伝【中古】",
+   "price": 2950,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798290609,
+   "shipping": 720,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1255863912",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-002"
+    }
+   ]
+  },
+  {
    "id": "yahoo:b1223090893",
    "site": "yahoo",
    "title": "動作未確認 説明書なし ドラゴンボールZ 超サイヤ伝説",
@@ -14652,7 +15007,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033987,
+   "endTime": 1798206787,
    "shipping": 630,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/b1223090893",
@@ -14740,7 +15095,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034125,
+   "endTime": 1798206925,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1256067749",
@@ -14766,6 +15121,28 @@
    "shipping": 790,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1206331993",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-004"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:o1197292673",
+   "site": "yahoo",
+   "title": "ドラゴンボールZ 超武闘伝3",
+   "price": 2970,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798120434,
+   "shipping": 790,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1197292673",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
@@ -14806,7 +15183,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031321,
+   "endTime": 1798203817,
    "shipping": 220,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1252667664",
@@ -14843,28 +15220,6 @@
    ]
   },
   {
-   "id": "yahoo:e1039676354",
-   "site": "yahoo",
-   "title": "【整備済】送料込 FC ドラゴンボールZ3 烈戦人造人間 箱説明書つき セーブ可 即決 ファミコン DRAGON BALL ZⅢ",
-   "price": 2980,
-   "buyNow": 2980,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1798030302,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/e1039676354",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "FC-006"
-    }
-   ]
-  },
-  {
    "id": "yahoo:m1185277421",
    "site": "yahoo",
    "title": "ジャンク品スーパーファミコン裸/箱説無 ドラゴンボールZ HYPER DIMENSION",
@@ -14894,7 +15249,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032682,
+   "endTime": 1798551083,
    "shipping": 580,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1055530512",
@@ -14905,28 +15260,6 @@
    "matches": [
     {
      "id": "DBC-022-02"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:n1254226864",
-   "site": "yahoo",
-   "title": "★ドラゴンボールZ外伝 サイヤ人絶滅計画 攻略本 1993年 初版 Vジャンプブックス 鳥山明 レトロゲーム 希少★",
-   "price": 2980,
-   "buyNow": 3980,
-   "bids": 0,
-   "format": "auction_buynow",
-   "endTime": 1798374461,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/n1254226864",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "GUIDE-007"
     }
    ]
   },
@@ -15129,6 +15462,28 @@
    ]
   },
   {
+   "id": "yahoo:f1161025659",
+   "site": "yahoo",
+   "title": "ドラカプ ドラゴンボールZ 戦士たちよ永遠なれ 悟空&悟飯 ゼットワールド編 フィギュア ドラゴンボールカプセル 彩色 筋斗雲",
+   "price": 3000,
+   "buyNow": 3000,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798114454,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1161025659",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-023-04"
+    }
+   ]
+  },
+  {
    "id": "yahoo:l1151109720",
    "site": "yahoo",
    "title": "ドラゴンボールカプセル ネオ 超サイヤ人 孫悟空 結集・伝説の超戦士編",
@@ -15180,7 +15535,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798010529,
+   "endTime": 1798096929,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l562750355",
@@ -15217,28 +15572,6 @@
    ]
   },
   {
-   "id": "yahoo:u1240610639",
-   "site": "yahoo",
-   "title": "J15-191 Vジャンプブックス ゲームシリーズ ドラゴンボールZ 超武闘伝 2 集英社",
-   "price": 3000,
-   "buyNow": 4000,
-   "bids": 0,
-   "format": "auction_buynow",
-   "endTime": 1798062914,
-   "shipping": 310,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/u1240610639",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "GUIDE-010"
-    }
-   ]
-  },
-  {
    "id": "yahoo:v1254509453",
    "site": "yahoo",
    "title": "ドラゴンボールZ 超武闘伝2",
@@ -15246,7 +15579,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034026,
+   "endTime": 1798206826,
    "shipping": 600,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1254509453",
@@ -15399,28 +15732,6 @@
    ]
   },
   {
-   "id": "yahoo:z655008298",
-   "site": "yahoo_flea",
-   "title": "【SFC】ドラゴンボールZ 超武闘伝 スーパーファミコン ソフト 箱・説明書付き",
-   "price": 3000,
-   "buyNow": 3000,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1820196698,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z655008298",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "SFC-002"
-    }
-   ]
-  },
-  {
    "id": "yahoo:z724612486",
    "site": "yahoo_flea",
    "title": "ドラゴンボール 神龍の謎 復刻版 後期版",
@@ -15485,6 +15796,28 @@
    "matches": [
     {
      "id": "FC-003"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:w1257360842",
+   "site": "yahoo",
+   "title": "★ファミコン★カセットのみ【ドラゴンボールZ2 激神フリーザ】★",
+   "price": 3058,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798205750,
+   "shipping": 450,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1257360842",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-005"
     }
    ]
   },
@@ -15566,6 +15899,28 @@
    "matches": [
     {
      "id": "FC-005"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:h1257358704",
+   "site": "yahoo",
+   "title": "★ファミコン★カセットのみ【ドラゴンボールZ3 烈戦人造人間】★",
+   "price": 3278,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798205393,
+   "shipping": 450,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1257358704",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "FC-006"
     }
    ]
   },
@@ -15734,7 +16089,7 @@
    "buyNow": 3480,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798062165,
+   "endTime": 1798666966,
    "shipping": 330,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1204277636",
@@ -15749,28 +16104,6 @@
    ]
   },
   {
-   "id": "yahoo:d1236830687",
-   "site": "yahoo",
-   "title": "ドラゴンボール Z ドラカプ ボーナスパーツ 宇宙一の戦い ポルンガ 未組 カプセル Dragon Ball Capsule bonus parts Porunga",
-   "price": 3500,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798033474,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/d1236830687",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-020-08"
-    }
-   ]
-  },
-  {
    "id": "yahoo:k1217057087",
    "site": "yahoo",
    "title": "ドラゴンボールZ外伝 サイヤ人絶滅計画 ファミコンソフト 箱 説明書",
@@ -15778,7 +16111,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798024854,
+   "endTime": 1798370455,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1217057087",
@@ -15844,7 +16177,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034139,
+   "endTime": 1798293339,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1256586799",
@@ -16072,28 +16405,6 @@
    ]
   },
   {
-   "id": "yahoo:z704297274",
-   "site": "yahoo_flea",
-   "title": "ファミコン ドラゴンボールZ 強襲!サイヤ人 箱・説明書付き",
-   "price": 3750,
-   "buyNow": 3750,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1823511353,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z704297274",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "FC-004"
-    }
-   ]
-  },
-  {
    "id": "yahoo:l1239638770",
    "site": "yahoo",
    "title": "ドラゴンボール 大魔王復活",
@@ -16123,7 +16434,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032787,
+   "endTime": 1798464787,
    "shipping": 720,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1256076586",
@@ -16134,50 +16445,6 @@
    "matches": [
     {
      "id": "FC-002"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:z440029358",
-   "site": "yahoo_flea",
-   "title": "ドラゴンボールカプセル ドラカプ 魔神ブウ編 超サイヤ人ベジットVS魔神ブウ",
-   "price": 3799,
-   "buyNow": 3799,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1810268212,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z440029358",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-006-03"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:z467243100",
-   "site": "yahoo_flea",
-   "title": "【中古】【ファミコン】ドラゴンボールZ 強襲 !サイヤ人（説明書付き）",
-   "price": 3799,
-   "buyNow": 3799,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1816698193,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z467243100",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-004"
     }
    ]
   },
@@ -16277,7 +16544,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798068290,
+   "endTime": 1798154690,
    "shipping": 360,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1246489878",
@@ -16446,7 +16713,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034226,
+   "endTime": 1798204614,
    "shipping": 460,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1255583452",
@@ -16512,7 +16779,7 @@
    "buyNow": 3980,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798066572,
+   "endTime": 1798325772,
    "shipping": 240,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e189924598",
@@ -16600,7 +16867,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798026056,
+   "endTime": 1798113288,
    "shipping": 810,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1086041422",
@@ -16867,7 +17134,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034392,
+   "endTime": 1798207193,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1251427148",
@@ -16951,6 +17218,28 @@
    ]
   },
   {
+   "id": "yahoo:z728811496",
+   "site": "yahoo_flea",
+   "title": "餃子撃破! 彩色 ドラゴンボールカプセル フィギュア 熱闘・天下一武道会編 ドラカプ クリリン チャオズ",
+   "price": 4100,
+   "buyNow": 4100,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1826794678,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z728811496",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-005-01"
+    }
+   ]
+  },
+  {
    "id": "yahoo:h1240905136",
    "site": "yahoo",
    "title": "中古トレーディングフィギュア でっかい希望!フュージョン 彩色版 「ドラゴンボールカプセル・ネオ 復活・脅威の魔人",
@@ -16958,7 +17247,7 @@
    "buyNow": 4180,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798068967,
+   "endTime": 1798673767,
    "shipping": 330,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1240905136",
@@ -17013,28 +17302,6 @@
    "matches": [
     {
      "id": "DBC-003-05"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:z728811496",
-   "site": "yahoo_flea",
-   "title": "餃子撃破! 彩色 ドラゴンボールカプセル フィギュア 熱闘・天下一武道会編 ドラカプ クリリン チャオズ",
-   "price": 4200,
-   "buyNow": 4200,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1826794678,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z728811496",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-005-01"
     }
    ]
   },
@@ -17120,7 +17387,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032643,
+   "endTime": 1798205443,
    "shipping": 970,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/m1226894371",
@@ -17324,7 +17591,7 @@
    "buyNow": 4480,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798032956,
+   "endTime": 1798119356,
    "shipping": 180,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1246048967",
@@ -17466,10 +17733,32 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031283,
+   "endTime": 1798204083,
    "shipping": 600,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/m1241780915",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-003"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:p1245059036",
+   "site": "yahoo",
+   "title": "ドラゴンボールZ 超武闘伝2",
+   "price": 4530,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798206144,
+   "shipping": 970,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1245059036",
    "grade": {
     "key": "loose",
     "label": "箱なし（ソフトのみ等）"
@@ -17488,7 +17777,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030894,
+   "endTime": 1798206212,
    "shipping": 360,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1239338660",
@@ -17640,28 +17929,6 @@
    ]
   },
   {
-   "id": "yahoo:l1251893619",
-   "site": "yahoo",
-   "title": "ジャンク ドラゴンボールZ 超武闘伝2 スーファミ",
-   "price": 4657,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798033579,
-   "shipping": 600,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/l1251893619",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "SFC-003"
-    }
-   ]
-  },
-  {
    "id": "yahoo:z746627818",
    "site": "yahoo_flea",
    "title": "ドラゴンボールZ カプセル ドラカプ タピオン フィギュア",
@@ -17713,7 +17980,7 @@
    "buyNow": 4719,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1797993012,
+   "endTime": 1798597812,
    "shipping": 0,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1251923317",
@@ -17750,6 +18017,28 @@
    ]
   },
   {
+   "id": "yahoo:k1257395318",
+   "site": "yahoo",
+   "title": "ドラゴンボールZ 超武闘伝2",
+   "price": 4730,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798203977,
+   "shipping": 970,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1257395318",
+   "grade": {
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
+   },
+   "matches": [
+    {
+     "id": "SFC-003"
+    }
+   ]
+  },
+  {
    "id": "yahoo:o1254110844",
    "site": "yahoo",
    "title": "箱無し 説明書あり ドラゴンボールZ 超武闘伝2 スーパーファミコン SFC",
@@ -17779,7 +18068,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032571,
+   "endTime": 1798206885,
    "shipping": 970,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/q1250294600",
@@ -17867,7 +18156,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798026153,
+   "endTime": 1798631465,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1239759310",
@@ -17928,6 +18217,28 @@
     },
     {
      "id": "DBC-011-03"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:b1257359303",
+   "site": "yahoo",
+   "title": "★ファミコン★箱説付【ドラゴンボール2 大魔王復活】★",
+   "price": 4818,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798205516,
+   "shipping": 450,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1257359303",
+   "grade": {
+    "key": "boxed",
+    "label": "箱付き"
+   },
+   "matches": [
+    {
+     "id": "FC-002"
     }
    ]
   },
@@ -18137,7 +18448,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029566,
+   "endTime": 1798288766,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1117053074",
@@ -18159,7 +18470,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030007,
+   "endTime": 1798375607,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1066692789",
@@ -18181,7 +18492,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029660,
+   "endTime": 1798288860,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1117069805",
@@ -18203,7 +18514,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028720,
+   "endTime": 1798288468,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1115890700",
@@ -18247,7 +18558,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028767,
+   "endTime": 1798288442,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1066724178",
@@ -18359,6 +18670,28 @@
    ]
   },
   {
+   "id": "yahoo:t1257427281",
+   "site": "yahoo",
+   "title": "中古 O507_4021 ドラゴンボールカプセル 2 ～宇宙一の戦い!!フリーザ編～ カラー全7種+ボーナス カプセル付き",
+   "price": 5000,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798288276,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1257427281",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-020"
+    }
+   ]
+  },
+  {
    "id": "yahoo:u1066705075",
    "site": "yahoo",
    "title": "ドラゴンボールZ ドラゴンボールカプセル・ネオ 結集・伝説の超戦士編 超サイヤ人孫悟空 カラー 新品",
@@ -18366,7 +18699,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029779,
+   "endTime": 1798375379,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1066705075",
@@ -18432,7 +18765,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028691,
+   "endTime": 1798288513,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1066700420",
@@ -18789,6 +19122,28 @@
    ]
   },
   {
+   "id": "yahoo:x1257362515",
+   "site": "yahoo",
+   "title": "★ファミコン★箱説付【ドラゴンボールZ3 烈戦人造人間】★",
+   "price": 5258,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798205066,
+   "shipping": 450,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1257362515",
+   "grade": {
+    "key": "boxed",
+    "label": "箱付き"
+   },
+   "matches": [
+    {
+     "id": "FC-006"
+    }
+   ]
+  },
+  {
    "id": "yahoo:s1240548230",
    "site": "yahoo",
    "title": "ドラゴンボールカプセル 孫悟空vsタンバリン ぶったおせピッコロ大魔王",
@@ -18796,7 +19151,7 @@
    "buyNow": 5390,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798003555,
+   "endTime": 1798608355,
    "shipping": 0,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1240548230",
@@ -18840,7 +19195,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028751,
+   "endTime": 1798288456,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1030858402",
@@ -18884,7 +19239,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030689,
+   "endTime": 1798289890,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1117084100",
@@ -18906,7 +19261,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028746,
+   "endTime": 1798288462,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1115893085",
@@ -18997,7 +19352,7 @@
    "buyNow": 5555,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798007529,
+   "endTime": 1798653666,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1212908769",
@@ -19019,7 +19374,7 @@
    "buyNow": 5586,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798031386,
+   "endTime": 1798636186,
    "shipping": 990,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1147539547",
@@ -19140,6 +19495,28 @@
    "matches": [
     {
      "id": "FC-001"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:z753712424",
+   "site": "yahoo_flea",
+   "title": "ドラゴンボールカプセル ドラカプ 帰ってきたセル編 崩された完全体 セル 孫悟飯 フィギュア",
+   "price": 5800,
+   "buyNow": 5800,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1829443602,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z753712424",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-027-06"
     }
    ]
   },
@@ -19339,7 +19716,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029766,
+   "endTime": 1798375366,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1117125353",
@@ -19439,7 +19816,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029525,
+   "endTime": 1798288725,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/j1117122903",
@@ -19461,7 +19838,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030714,
+   "endTime": 1798289915,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1066687989",
@@ -19472,6 +19849,28 @@
    "matches": [
     {
      "id": "DBC-014-06"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:p1253577404",
+   "site": "yahoo",
+   "title": "【袋未開封品】 メガハウス ドラゴンボールカプセル 孫悟空&スノ",
+   "price": 6000,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798206676,
+   "shipping": 600,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1253577404",
+   "grade": {
+    "key": "sealed",
+    "label": "未開封・新品"
+   },
+   "matches": [
+    {
+     "id": "DBC-004-04"
     }
    ]
   },
@@ -19527,7 +19926,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028708,
+   "endTime": 1798288478,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1117072816",
@@ -19658,28 +20057,6 @@
    ]
   },
   {
-   "id": "yahoo:z753712424",
-   "site": "yahoo_flea",
-   "title": "ドラゴンボールカプセル ドラカプ 帰ってきたセル編 崩された完全体 セル 孫悟飯 フィギュア",
-   "price": 6200,
-   "buyNow": 6200,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1829443602,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z753712424",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-027-06"
-    }
-   ]
-  },
-  {
    "id": "yahoo:r1110934530",
    "site": "yahoo",
    "title": "ドラゴンボールカプセル ぶったおせピッコロ大魔王 ドラゴンボールクライシス編 ボーナスパーツ（BP）「孫悟空vsピッコロ大魔王」の一部",
@@ -19687,7 +20064,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028100,
+   "endTime": 1798287300,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1110934530",
@@ -19775,7 +20152,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027685,
+   "endTime": 1798286886,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1117064607",
@@ -19819,7 +20196,7 @@
    "buyNow": 6510,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798020850,
+   "endTime": 1798625650,
    "shipping": 0,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1183272169",
@@ -19885,7 +20262,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033324,
+   "endTime": 1798206134,
    "shipping": 240,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/q1161252755",
@@ -19932,7 +20309,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031002,
+   "endTime": 1798376784,
    "shipping": 800,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1252093157",
@@ -20045,7 +20422,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029663,
+   "endTime": 1798288863,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1115745251",
@@ -20070,7 +20447,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798029694,
+   "endTime": 1798375295,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o439243745",
@@ -20085,24 +20462,24 @@
    ]
   },
   {
-   "id": "yahoo:p1253577404",
+   "id": "yahoo:q1178340552",
    "site": "yahoo",
-   "title": "【袋未開封品】 メガハウス ドラゴンボールカプセル 孫悟空&スノ",
+   "title": "ドラゴンボールZ外伝 サイヤ人絶滅計画 ファミコン ファミリーコンピューター ソフト カセット",
    "price": 7000,
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031871,
-   "shipping": 600,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/p1253577404",
+   "endTime": 1798710666,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1178340552",
    "grade": {
-    "key": "sealed",
-    "label": "未開封・新品"
+    "key": "loose",
+    "label": "箱なし（ソフトのみ等）"
    },
    "matches": [
     {
-     "id": "DBC-004-04"
+     "id": "FC-007"
     }
    ]
   },
@@ -20191,6 +20568,28 @@
    "matches": [
     {
      "id": "DBC-025-03"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:p1254107279",
+   "site": "yahoo",
+   "title": "【中古】メガハウス チチ＆恐竜 彩色版 ドラゴンボールカプセル8 マジュニアの脅威 ドラゴンボールアドベンチャー編[249105105658]",
+   "price": 7260,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798208694,
+   "shipping": 800,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1254107279",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-003-02"
     }
    ]
   },
@@ -20481,28 +20880,6 @@
    ]
   },
   {
-   "id": "yahoo:g1257121491",
-   "site": "yahoo",
-   "title": "【箱付き】ドラゴンボールZハイパーディメンション スーパーファミコン SFC スーファミ",
-   "price": 7700,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798031165,
-   "shipping": 330,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/g1257121491",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "SFC-007"
-    }
-   ]
-  },
-  {
    "id": "yahoo:w1256626147",
    "site": "yahoo",
    "title": "ドラゴンボールカプセルネオ 熱闘・天下一武道会編 いざ武道会 彩色ver. 幼少期 孫悟空 クリリン ジオラマフィギュア T387-1-2",
@@ -20532,7 +20909,7 @@
    "buyNow": 7714,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798028279,
+   "endTime": 1798201079,
    "shipping": 100,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1256581175",
@@ -20609,6 +20986,28 @@
    "matches": [
     {
      "id": "DBC-025-06"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:z706413578",
+   "site": "yahoo_flea",
+   "title": "ドラゴンボールZ カードダス奥義大全書 少年ジャンプ特別編集",
+   "price": 7800,
+   "buyNow": 7800,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1823823846,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z706413578",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "BOOK-003"
     }
    ]
   },
@@ -20711,7 +21110,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030690,
+   "endTime": 1798289891,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1115733527",
@@ -20758,7 +21157,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798034850,
+   "endTime": 1798121250,
    "shipping": 200,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1239693313",
@@ -20905,28 +21304,6 @@
    ]
   },
   {
-   "id": "yahoo:z706413578",
-   "site": "yahoo_flea",
-   "title": "ドラゴンボールZ カードダス奥義大全書 少年ジャンプ特別編集",
-   "price": 8000,
-   "buyNow": 8000,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1823823846,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z706413578",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "BOOK-003"
-    }
-   ]
-  },
-  {
    "id": "yahoo:n1151819646",
    "site": "yahoo",
    "title": "中古スーパーファミコンソフト ドラゴンボールZ 超サイヤ伝説",
@@ -20967,6 +21344,28 @@
    "matches": [
     {
      "id": "SFC-005"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:f1254106948",
+   "site": "yahoo",
+   "title": "【中古】メガハウス 孫悟空＆クリリン いざ武道会 彩色ver. ドラゴンボールカプセル・ネオ 熱闘・天下一武道会編[249105105656]",
+   "price": 8470,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798209992,
+   "shipping": 800,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1254106948",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-005-02"
     }
    ]
   },
@@ -21091,7 +21490,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027259,
+   "endTime": 1798116408,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1217216669",
@@ -21275,6 +21674,28 @@
    ]
   },
   {
+   "id": "yahoo:c1252689538",
+   "site": "yahoo",
+   "title": "未開封 ドラゴンボールカプセル ドラカプ 戦慄の戦い！！セル編 全7種 1BOX フィギュア ドラゴンボールZ",
+   "price": 9000,
+   "buyNow": 12000,
+   "bids": 0,
+   "format": "auction_buynow",
+   "endTime": 1798641502,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1252689538",
+   "grade": {
+    "key": "sealed",
+    "label": "未開封・新品"
+   },
+   "matches": [
+    {
+     "id": "DBC-021"
+    }
+   ]
+  },
+  {
    "id": "yahoo:o1229219019",
    "site": "yahoo",
    "title": "DE08t【ゲーム】FC ドラゴンボール3 悟空伝 ファミリーコンピュータ ファミコン 箱・取説あり バンダイ",
@@ -21348,7 +21769,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798030557,
+   "endTime": 1798203358,
    "shipping": 600,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1239597764",
@@ -21366,11 +21787,11 @@
    "id": "yahoo:h1250845006",
    "site": "yahoo",
    "title": "ドラゴンボール カプセル ネオ EDITION of THE MOVIE 孫悟飯とハイヤードラゴン フィギュア",
-   "price": 9411,
+   "price": 9317,
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031986,
+   "endTime": 1798204786,
    "shipping": 790,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1250845006",
@@ -21425,28 +21846,6 @@
    "matches": [
     {
      "id": "DBC-009-02"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:z732645062",
-   "site": "yahoo_flea",
-   "title": "ドラゴンボールカプセル ネオ 覚醒・怒れる超戦士 フリーザ編 ナメック星行き発進！ ブルマ ドラゴンボール フィギュア ドラカプ",
-   "price": 9500,
-   "buyNow": 9500,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1827223080,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z732645062",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-018-03"
     }
    ]
   },
@@ -21637,7 +22036,7 @@
    "buyNow": 15000,
    "bids": 0,
    "format": "auction_buynow",
-   "endTime": 1798027254,
+   "endTime": 1798113855,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1106827434",
@@ -21725,7 +22124,7 @@
    "buyNow": 9980,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798038196,
+   "endTime": 1798642996,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1171779697",
@@ -22149,7 +22548,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798033751,
+   "endTime": 1798206552,
    "shipping": 600,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1066855020",
@@ -22186,46 +22585,24 @@
    ]
   },
   {
-   "id": "yahoo:e1256474844",
+   "id": "yahoo:s1255009271",
    "site": "yahoo",
-   "title": "ドラゴンボール カプセル ドラカプ この世はでっかい宝島 クロニクル編 孫悟空 猿 丸太 フィギュア メガハウス 激安1円スタート",
-   "price": 10500,
+   "title": "【中古】メガハウス いざ武道会 彩色ver. ドラゴンボールカプセル・ネオ 熱闘・天下一武道会編[240015273468]",
+   "price": 10285,
    "buyNow": null,
-   "bids": 7,
+   "bids": 0,
    "format": "auction",
-   "endTime": 1798027626,
-   "shipping": 900,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/e1256474844",
+   "endTime": 1798209916,
+   "shipping": 800,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1255009271",
    "grade": {
     "key": "other",
     "label": "中古・記載なし"
    },
    "matches": [
     {
-     "id": "DBC-004-01"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:x1256467892",
-   "site": "yahoo",
-   "title": "ドラゴンボールカプセル ドラカプ メモリーズ編 ボーナスパーツ ウーロン(変化)&亀仙人&ブルマ フィギュア メガハウス 激安1円スタート",
-   "price": 10501,
-   "buyNow": null,
-   "bids": 7,
-   "format": "auction",
-   "endTime": 1798028820,
-   "shipping": 900,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/x1256467892",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-001-08"
+     "id": "DBC-005-02"
     }
    ]
   },
@@ -22339,28 +22716,6 @@
    "matches": [
     {
      "id": "DBC-025-04"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:c1254095967",
-   "site": "yahoo",
-   "title": "【中古】ジャンク)ゴテンクス カミカゼアタック戦略会議 ドラカプ ドラゴンボールカプセル?ネオ 帰ってきた魔人ブウ編 ボーナスパーツ",
-   "price": 10972,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798030477,
-   "shipping": 800,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/c1254095967",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-006-08"
     }
    ]
   },
@@ -22519,72 +22874,6 @@
    ]
   },
   {
-   "id": "yahoo:z748552838",
-   "site": "yahoo_flea",
-   "title": "【極美品】FC ドラゴンボール 神龍の謎 FC Dragon Ball Shenron no Nazo Near Mint",
-   "price": 11200,
-   "buyNow": 11200,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1828878854,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z748552838",
-   "grade": {
-    "key": "loose",
-    "label": "箱なし（ソフトのみ等）"
-   },
-   "matches": [
-    {
-     "id": "FC-001"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:1254080644",
-   "site": "yahoo",
-   "title": "【中古】ジャンク)天使悟空＆界王様 ドラゴンボールカプセル・ネオ「帰ってきたセル編」 ボーナスパーツ[240019541074]",
-   "price": 11550,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798028267,
-   "shipping": 800,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/1254080644",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-027-08"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:o1254102473",
-   "site": "yahoo",
-   "title": "【中古】SFC）ドラゴンボールZ 超悟空伝[覚醒編] 箱傷み[240022210626]",
-   "price": 11748,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798030679,
-   "shipping": 800,
-   "store": true,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/o1254102473",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "SFC-006"
-    }
-   ]
-  },
-  {
    "id": "yahoo:z646906578",
    "site": "yahoo_flea",
    "title": "ドラゴンボールカプセル ドラカプ 亀仙人＆人魚さん マジュニアの脅威 アドベンチャー編",
@@ -22658,7 +22947,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032256,
+   "endTime": 1798205056,
    "shipping": 1400,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1232783670",
@@ -22790,7 +23079,7 @@
    "buyNow": 12000,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798025681,
+   "endTime": 1798628680,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1222700043",
@@ -22937,6 +23226,28 @@
    ]
   },
   {
+   "id": "yahoo:z732639428",
+   "site": "yahoo_flea",
+   "title": "ドラゴンボールカプセル ぶったおせピッコロ大魔王 クライシス編 孫悟空 ブルマ ドラカプ フィギュア メガハウス 鳥山明",
+   "price": 12000,
+   "buyNow": 12000,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1827222694,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z732639428",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-002-07"
+    }
+   ]
+  },
+  {
    "id": "yahoo:z735455542",
    "site": "yahoo_flea",
    "title": "ドラゴンボールカプセル ドラカプ 孫悟空 少年期 フィギュアムラサキ曹長",
@@ -22988,7 +23299,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032937,
+   "endTime": 1798205737,
    "shipping": 460,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/b1243280456",
@@ -23010,7 +23321,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032297,
+   "endTime": 1798205097,
    "shipping": 460,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1223359668",
@@ -23021,6 +23332,28 @@
    "matches": [
     {
      "id": "SFC-007"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:k1254997794",
+   "site": "yahoo",
+   "title": "【中古】メガハウス 孫悟空＆ブルマ 彩色版 ドラゴンボールカプセル7 ぶったおせピッコロ大魔王ドラゴンボールクライシス編[249105106305]",
+   "price": 12100,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798210650,
+   "shipping": 800,
+   "store": true,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1254997794",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-002-07"
     }
    ]
   },
@@ -23054,7 +23387,7 @@
    "buyNow": 12350,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027791,
+   "endTime": 1798200592,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1104476802",
@@ -23157,6 +23490,28 @@
    ]
   },
   {
+   "id": "yahoo:z529487898",
+   "site": "yahoo_flea",
+   "title": "ドラゴンボール カプセル メディカルマシーン ベジータ",
+   "price": 12700,
+   "buyNow": 12700,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1828996120,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z529487898",
+   "grade": {
+    "key": "other",
+    "label": "中古・記載なし"
+   },
+   "matches": [
+    {
+     "id": "DBC-028-08"
+    }
+   ]
+  },
+  {
    "id": "yahoo:z696505498",
    "site": "yahoo_flea",
    "title": "ドラカプ クリリンVSマジュニア 彩色版 未開封 ドラゴンボールカプセル",
@@ -23203,7 +23558,7 @@
   {
    "id": "yahoo:z751002866",
    "site": "yahoo_flea",
-   "title": "ドラゴンボール大全集 別巻 カードダスパーフェクトファイル PART 1 付録カード付き",
+   "title": "ドラゴンボール大全集 別巻 カードダスパーフェクトファイル PART1 付録カード付き",
    "price": 12980,
    "buyNow": 12980,
    "bids": 0,
@@ -23296,7 +23651,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798027811,
+   "endTime": 1798287011,
    "shipping": 290,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1065860016",
@@ -23443,50 +23798,6 @@
    ]
   },
   {
-   "id": "yahoo:l1256481883",
-   "site": "yahoo",
-   "title": "ドラゴンボールカプセル ドラカプ マジュニアの脅威 ドラゴンボールアドベンチャー編 孫悟空&怪魚 フィギュア メガハウス 激安1円スタート",
-   "price": 13500,
-   "buyNow": null,
-   "bids": 9,
-   "format": "auction",
-   "endTime": 1798028075,
-   "shipping": 900,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/l1256481883",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-003-01"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:z732639428",
-   "site": "yahoo_flea",
-   "title": "ドラゴンボールカプセル ぶったおせピッコロ大魔王 クライシス編 孫悟空 ブルマ ドラカプ フィギュア メガハウス 鳥山明",
-   "price": 13500,
-   "buyNow": 13500,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1827222694,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z732639428",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-002-07"
-    }
-   ]
-  },
-  {
    "id": "yahoo:d1248609148",
    "site": "yahoo",
    "title": "【レトロゲーム】【SFC】ドラゴンボールZ HyperDimension（ハイパーディメンション） 箱説付 動作確認済 任天堂 Nintendo ソフト 1016",
@@ -23494,7 +23805,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798039213,
+   "endTime": 1798298414,
    "shipping": 650,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1248609148",
@@ -23527,6 +23838,28 @@
    "matches": [
     {
      "id": "DBC-001-04"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:n1229880637",
+   "site": "yahoo",
+   "title": "f-424 未開封 希少 コレクター品 SFC スーパーファミコン ドラゴンボールZ 超武闘伝3 任天堂 NINTENDO",
+   "price": 13800,
+   "buyNow": null,
+   "bids": 0,
+   "format": "auction",
+   "endTime": 1798376307,
+   "shipping": 230,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/n1229880637",
+   "grade": {
+    "key": "sealed",
+    "label": "未開封・新品"
+   },
+   "matches": [
+    {
+     "id": "SFC-004"
     }
    ]
   },
@@ -23626,7 +23959,7 @@
    "buyNow": 14250,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798030760,
+   "endTime": 1798117160,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/p1104477493",
@@ -23931,7 +24264,7 @@
    "buyNow": 16940,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798012438,
+   "endTime": 1798617238,
    "shipping": 0,
    "store": true,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1250064620",
@@ -24173,7 +24506,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031003,
+   "endTime": 1798376783,
    "shipping": 800,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1254107411",
@@ -24254,6 +24587,28 @@
    ]
   },
   {
+   "id": "yahoo:z753576564",
+   "site": "yahoo_flea",
+   "title": "スーパーファミコン ドラゴンボールZ HYPER DIMENSION 箱 説明書付 SFC ハイパーディメンション",
+   "price": 19999,
+   "buyNow": 19999,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1829414313,
+   "shipping": 0,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/z753576564",
+   "grade": {
+    "key": "boxed",
+    "label": "箱付き"
+   },
+   "matches": [
+    {
+     "id": "SFC-007"
+    }
+   ]
+  },
+  {
    "id": "yahoo:b1094338187",
    "site": "yahoo",
    "title": "ドラゴンボールカプセル・ネオ 熱闘・天下一武道会編 グルグルガムで悟空ピンチ",
@@ -24272,6 +24627,31 @@
    "matches": [
     {
      "id": "DBC-005-05"
+    }
+   ]
+  },
+  {
+   "id": "yahoo:b1234602412",
+   "site": "yahoo",
+   "title": "未開封 フィギュア 全3種セット ドラゴンボールカプセル ドラカプメモリアル ドラゴンボールZ 超サイヤ人3 孫悟空 再販 鳥山明 メガハウス",
+   "price": 20000,
+   "buyNow": 20000,
+   "bids": 0,
+   "format": "fixed",
+   "endTime": 1798208813,
+   "shipping": null,
+   "store": false,
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1234602412",
+   "grade": {
+    "key": "sealed",
+    "label": "未開封・新品"
+   },
+   "matches": [
+    {
+     "id": "DBC-010"
+    },
+    {
+     "id": "DBC-011"
     }
    ]
   },
@@ -24327,7 +24707,7 @@
    "buyNow": 20000,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798027692,
+   "endTime": 1798200493,
    "shipping": 0,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1104486290",
@@ -24426,28 +24806,6 @@
    "matches": [
     {
      "id": "DBC-001-08"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:z753576564",
-   "site": "yahoo_flea",
-   "title": "スーパーファミコン ドラゴンボールZ HYPER DIMENSION 箱 説明書付 SFC ハイパーディメンション",
-   "price": 20999,
-   "buyNow": 20999,
-   "bids": 0,
-   "format": "fixed",
-   "endTime": 1829414313,
-   "shipping": 0,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/z753576564",
-   "grade": {
-    "key": "boxed",
-    "label": "箱付き"
-   },
-   "matches": [
-    {
-     "id": "SFC-007"
     }
    ]
   },
@@ -24811,7 +25169,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032558,
+   "endTime": 1798291758,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1238865063",
@@ -24833,7 +25191,7 @@
    "buyNow": 27000,
    "bids": 0,
    "format": "fixed",
-   "endTime": 1798030666,
+   "endTime": 1798117066,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1234193963",
@@ -25383,7 +25741,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037425,
+   "endTime": 1798642225,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1248322575",
@@ -25625,7 +25983,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037422,
+   "endTime": 1798642222,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1248318987",
@@ -25647,7 +26005,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032848,
+   "endTime": 1798637648,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1248454885",
@@ -25977,7 +26335,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037426,
+   "endTime": 1798642226,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/p1248325802",
@@ -25999,7 +26357,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798031811,
+   "endTime": 1798119625,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1229938376",
@@ -26021,7 +26379,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037423,
+   "endTime": 1798642223,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1248318886",
@@ -26112,7 +26470,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032847,
+   "endTime": 1798637647,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1248453660",
@@ -26137,7 +26495,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032846,
+   "endTime": 1798637646,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1248453284",
@@ -26159,7 +26517,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798032845,
+   "endTime": 1798637645,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1248455132",
@@ -26181,7 +26539,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037428,
+   "endTime": 1798642228,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/o1248320759",
@@ -26225,7 +26583,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037427,
+   "endTime": 1798642227,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1248320930",
@@ -26335,7 +26693,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037424,
+   "endTime": 1798642224,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1248343157",
@@ -26372,28 +26730,6 @@
    ]
   },
   {
-   "id": "yahoo:e1254750537",
-   "site": "yahoo",
-   "title": "即決■新品袋未開封■ドラゴンボールカプセル ネオ 結集・伝説の超戦士編■彩色のみ 全8種セット■ドラカプ 悟空 悟飯 鳥山明",
-   "price": 65800,
-   "buyNow": 66000,
-   "bids": 0,
-   "format": "auction_buynow",
-   "endTime": 1798071439,
-   "shipping": null,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/e1254750537",
-   "grade": {
-    "key": "sealed",
-    "label": "未開封・新品"
-   },
-   "matches": [
-    {
-     "id": "DBC-014"
-    }
-   ]
-  },
-  {
    "id": "yahoo:t1230202918",
    "site": "yahoo",
    "title": "中古54217150 ドラゴンボールカプセル ネオ 復活 脅威の魔人ブウ編 ドラカプ 彩色セット フルカラー フルコンプ ボーナスパーツ付 内未開封",
@@ -26401,7 +26737,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798028739,
+   "endTime": 1798201539,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1230202918",
@@ -26489,7 +26825,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798020513,
+   "endTime": 1798106913,
    "shipping": 500,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/u1202437812",
@@ -26588,28 +26924,6 @@
    "matches": [
     {
      "id": "DBC-002"
-    }
-   ]
-  },
-  {
-   "id": "yahoo:u1215757810",
-   "site": "yahoo",
-   "title": "ドラゴンボールカプセル ネオ 摩訶不思議 総集編 彩色版 カラー全7種＋1種 フルコンプ メガハウス",
-   "price": 88000,
-   "buyNow": null,
-   "bids": 0,
-   "format": "auction",
-   "endTime": 1798030289,
-   "shipping": 750,
-   "store": false,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/u1215757810",
-   "grade": {
-    "key": "other",
-    "label": "中古・記載なし"
-   },
-   "matches": [
-    {
-     "id": "DBC-026"
     }
    ]
   },
@@ -26731,7 +27045,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037430,
+   "endTime": 1798642230,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1248309979",
@@ -26753,7 +27067,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798037428,
+   "endTime": 1798642228,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/w1248306687",
@@ -26775,7 +27089,7 @@
    "buyNow": null,
    "bids": 0,
    "format": "auction",
-   "endTime": 1798038154,
+   "endTime": 1798642954,
    "shipping": null,
    "store": false,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t806670507",
